@@ -152,7 +152,7 @@ export function normalise(text: string): string {
   return text
     .toLowerCase()
     .normalize('NFD')
-    .replace(/[\u0300-\u036f\u064b-\u0655]/g, '')
+    .replace(/[\u0300-\u036f\u0640\u064b-\u0655]/g, '')
     .replace(/[أإآ]/g, 'ا')
     .replace(/ى/g, 'ي')
     .replace(/ة/g, 'ه')

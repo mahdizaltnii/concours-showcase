@@ -17,7 +17,7 @@ Then open <http://localhost:4321/concours-showcase/>. The French version is at `
 
 | Command | What it does |
 | --- | --- |
-| `npm test` | Tests the deadline rules |
+| `npm test` | Tests the deadline rules and the daily search |
 | `npm run check` | Checks the code types |
 | `npm run build` | Checks every concours file and builds the site in `dist/` |
 
@@ -33,6 +33,12 @@ Each concours is one file in `src/data/concours/`. Copy an existing file, give i
 - `checkedAgainstNotice`: set it to `true` only after comparing the entry with the official notice. Until then the page shows a caution.
 
 The full list of fields is in `src/lib/schema.ts`. The build fails if a date is impossible, a translation is missing or the posts don't add up.
+
+## Daily search for new concours
+
+Every morning at 7:20, `.github/workflows/find-concours.yml` looks for new concours and opens one issue listing what it found, with links and deadlines. It never changes the site. Tick the ones to add, prepare their files, then close the issue.
+
+It reads Tunisie Concours (which follows concours.gov.tn), Kedma.TN and Concouret. It can't read concours.gov.tn or emploi.nat.tn directly, because they don't answer GitHub's servers, and it doesn't read Facebook. If a website can't be read, the job fails and GitHub sends an email.
 
 ## Publishing
 
