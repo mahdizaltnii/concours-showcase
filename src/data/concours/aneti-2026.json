@@ -1,0 +1,127 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "الوكالة الوطنية للتشغيل والعمل المستقل",
+    "fr": "Agence nationale pour l’emploi et le travail indépendant (ANETI)"
+  },
+  "title": {
+    "ar": "انتداب 179 عونا وإطارا",
+    "fr": "Recrutement de 179 agents et cadres"
+  },
+  "posts": 179,
+  "positions": [
+    {
+      "name": {
+        "ar": "مستشار تشغيل (علوم التصرف، علوم اقتصادية، علم النفس)",
+        "fr": "Conseiller à l’emploi (gestion, économie, psychologie)"
+      },
+      "count": 95
+    },
+    {
+      "name": {
+        "ar": "عامل تنظيف",
+        "fr": "Agent de nettoyage"
+      },
+      "count": 42
+    },
+    {
+      "name": {
+        "ar": "متصرف",
+        "fr": "Administrateur"
+      },
+      "count": 16
+    },
+    {
+      "name": {
+        "ar": "مساعد حارس",
+        "fr": "Aide-gardien"
+      },
+      "count": 10
+    },
+    {
+      "name": {
+        "ar": "ملحق إدارة (محاسبة، مالية)",
+        "fr": "Attaché d’administration (comptabilité, finance)"
+      },
+      "count": 5
+    },
+    {
+      "name": {
+        "ar": "سائق",
+        "fr": "Chauffeur"
+      },
+      "count": 5
+    },
+    {
+      "name": {
+        "ar": "تقني سام",
+        "fr": "Technicien supérieur"
+      },
+      "count": 4
+    },
+    {
+      "name": {
+        "ar": "مهندس أول",
+        "fr": "Ingénieur principal"
+      },
+      "count": 2
+    }
+  ],
+  "levels": [
+    "school",
+    "technician",
+    "licence",
+    "engineer"
+  ],
+  "closes": "2027-01-12",
+  "apply": {
+    "online": "https://www.emploi.nat.tn/fo/Fr/global.php?page=2062",
+    "paper": "if-invited",
+    "paperBy": [
+      "post",
+      "in-person"
+    ],
+    "address": {
+      "ar": "الوكالة الوطنية للتشغيل والعمل المستقل، 19 نهج صدربعل، 1002 تونس",
+      "fr": "ANETI, 19 rue Asdrubal, 1002 Tunis"
+    },
+    "steps": {
+      "ar": [
+        "سجّل على موقع الوكالة واختر الخطة والاختصاص ومكان العمل.",
+        "اطبع الاستمارة واحتفظ برقم التسجيل.",
+        "إذا وصلتك دعوة برسالة مضمونة وإرسالية قصيرة، أرسل الملف الورقي في الأجل المذكور فيها."
+      ],
+      "fr": [
+        "Inscrivez-vous sur le site de l’ANETI en choisissant le poste, la spécialité et le lieu de travail.",
+        "Imprimez le formulaire et gardez votre numéro d’inscription.",
+        "Si vous êtes convoqué par lettre recommandée et SMS, envoyez le dossier papier dans le délai indiqué."
+      ]
+    }
+  },
+  "conditions": {
+    "ar": [
+      "الإطارات وأعوان التسيير: من 18 إلى 40 سنة في 1 جانفي 2026.",
+      "أعوان التنفيذ: من 18 إلى 35 سنة في 1 جانفي 2026.",
+      "السائق: رخصة سياقة صنف «ب» منذ سنتين على الأقل."
+    ],
+    "fr": [
+      "Cadres et agents de maîtrise : de 18 à 40 ans au 1er janvier 2026.",
+      "Agents d’exécution : de 18 à 35 ans au 1er janvier 2026.",
+      "Chauffeur : permis B depuis au moins deux ans."
+    ]
+  },
+  "communique": "https://www.emploi.nat.tn/ckeditor/ckfinder/userfiles/files/%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86.pdf",
+  "website": "https://www.emploi.nat.tn",
+  "sources": [
+    {
+      "name": "Kedma.TN",
+      "url": "https://www.kedma.tn/2026/12/Concours%20ANETI%202026.html"
+    },
+    {
+      "name": "Tunis Now",
+      "url": "https://www.tunisnow.tn/%D8%A7%D9%84%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%86%D8%AA%D8%AF%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%D8%A7%D8%AA-%D9%85%D8%AA%D8%B9%D8%AF%D8%AF%D8%A9/"
+    }
+  ],
+  "checkedAgainstNotice": false,
+  "updated": "2026-12-24"
+}

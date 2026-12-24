@@ -1,0 +1,76 @@
+---
+import '../styles/global.css';
+import { homePath } from '../lib/concours';
+import { ui, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  /** This page's address in each language. */
+  paths: Record<Lang, string>;
+}
+const { lang, title, description, paths } = Astro.props;
+const t = ui[lang];
+const other: Lang = lang === 'ar' ? 'fr' : 'ar';
+const absolute = (path: string) => new URL(path, Astro.site).href;
+---
+
+<!doctype html>
+<html lang={lang} dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <link rel="canonical" href={absolute(paths[lang])} />
+    <link rel="alternate" hreflang="ar" href={absolute(paths.ar)} />
+    <link rel="alternate" hreflang="fr" href={absolute(paths.fr)} />
+    <link rel="icon" href={`${homePath('ar')}favicon.svg`} type="image/svg+xml" />
+  </head>
+  <body class="flex min-h-dvh flex-col">
+    <header class="bg-door text-white">
+      <div class="wrap flex items-center justify-between gap-4 pt-3">
+        <a href={homePath(lang)} class="font-display py-2 font-semibold">{t.siteName}</a>
+        <a
+          href={paths[other]}
+          lang={other}
+          hreflang={other}
+          class="rounded-md border border-white/50 px-4 py-2 hover:bg-white hover:text-[#0f56b3]">{t.otherLang}</a
+        >
+      </div>
+      <slot name="header" />
+    </header>
+    <main class="flex-1"><slot /></main>
+    <footer class="bg-door mt-16 text-white">
+      <p class="wrap py-8">{t.footer}</p>
+    </footer>
+    <script>
+      import { daysBetween, stateOf, todayInTunis } from '../lib/dates.ts';
+      import { relativeDays, ui, type Lang } from '../lib/i18n';
+
+      // The pages are built once a day. This keeps deadlines right in between.
+      const lang = document.documentElement.lang as Lang;
+      const today = todayInTunis();
+      for (const el of document.querySelectorAll<HTMLElement>('[data-closes]')) {
+        const { opens, closes = '' } = el.dataset;
+        const state = stateOf({ opens, closes }, today);
+        const days = daysBetween(today, closes);
+        el.dataset.state = state;
+        const label = el.querySelector<HTMLElement>('[data-left]');
+        if (!label) continue;
+        const t = ui[lang];
+        if (state === 'closed') label.textContent = t.closed;
+        else if (days === 0) label.textContent = t.today;
+        else label.textContent = `${t.closesIn} ${relativeDays(days, lang)}`;
+        label.classList.toggle('text-urgent', days <= 7);
+        label.classList.toggle('font-semibold', days <= 7);
+        const opening = el.querySelector<HTMLElement>('[data-opening]');
+        if (opening) opening.hidden = state !== 'upcoming';
+      }
+      document.dispatchEvent(new Event('deadlines-ready'));
+    </script>
+  </body>
+</html>

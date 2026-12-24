@@ -1,0 +1,93 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "وزارة التشغيل والتكوين المهني",
+    "fr": "Ministère de l’Emploi et de la Formation professionnelle"
+  },
+  "title": {
+    "ar": "انتداب 35 مهندسا ومتصرفا وتقنيا",
+    "fr": "Recrutement de 35 ingénieurs, administrateurs et techniciens"
+  },
+  "posts": 35,
+  "positions": [
+    {
+      "name": {
+        "ar": "متصرف (قانون، علوم اقتصادية)",
+        "fr": "Administrateur (droit, sciences économiques)"
+      },
+      "count": 15
+    },
+    {
+      "name": {
+        "ar": "تقني أول (إعلامية)",
+        "fr": "Technicien principal (informatique)"
+      },
+      "count": 10
+    },
+    {
+      "name": {
+        "ar": "تقني",
+        "fr": "Technicien"
+      },
+      "count": 6
+    },
+    {
+      "name": {
+        "ar": "مهندس أول (شبكات، كهرباء)",
+        "fr": "Ingénieur principal (réseaux, électricité)"
+      },
+      "count": 4
+    }
+  ],
+  "levels": [
+    "technician",
+    "licence",
+    "engineer"
+  ],
+  "opens": "2026-11-30",
+  "closes": "2026-12-30",
+  "examDate": "2027-01-29",
+  "apply": {
+    "online": "https://concours.emploi.gov.tn",
+    "paper": "if-invited",
+    "steps": {
+      "ar": [
+        "اختر المناظرة والخطة والاختصاص على موقع التسجيل.",
+        "عمّر الاستمارة، راجعها ثم احتفظ بنسخة منها.",
+        "لا ترسل أي ملف ورقي الآن: يُطلب الملف فقط من المترشحين المدعوين."
+      ],
+      "fr": [
+        "Choisissez le concours, le poste et la spécialité sur le site d’inscription.",
+        "Remplissez le formulaire, vérifiez-le et gardez-en une copie.",
+        "N’envoyez aucun dossier papier maintenant : il est demandé seulement aux candidats convoqués."
+      ]
+    }
+  },
+  "conditions": {
+    "ar": [
+      "السن: 40 سنة على أقصى تقدير، مع مراعاة الاستثناءات القانونية.",
+      "المهندسون: الشهادة الوطنية لمهندس والترسيم بعمادة المهندسين."
+    ],
+    "fr": [
+      "Âge : 40 ans au maximum, sauf exceptions légales.",
+      "Ingénieurs : diplôme national d’ingénieur et inscription à l’Ordre des ingénieurs."
+    ]
+  },
+  "warning": {
+    "ar": "تختلف المصادر في توزيع خطط التقنيين الستة حسب الاختصاص. راجع البلاغ الرسمي.",
+    "fr": "Les sources ne donnent pas la même répartition des 6 postes de technicien par spécialité. Vérifiez l’avis officiel."
+  },
+  "website": "https://concours.emploi.gov.tn",
+  "sources": [
+    {
+      "name": "Kedma.TN",
+      "url": "https://www.kedma.tn/2026/11/concours.emploi.gov.tn.html"
+    },
+    {
+      "name": "Gnet News",
+      "url": "https://news.gnet.tn/emploi-35-postes-a-pourvoir-au-ministere-par-concours-externe/"
+    }
+  ],
+  "checkedAgainstNotice": false,
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,125 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "الشركة التونسية لصناعات التكرير",
+    "fr": "Société tunisienne des industries de raffinage (STIR)"
+  },
+  "title": {
+    "ar": "انتداب 29 عونا وإطارا ببنزرت",
+    "fr": "Recrutement de 29 agents et cadres à Bizerte"
+  },
+  "posts": 29,
+  "positions": [
+    {
+      "name": {
+        "ar": "عون حراسة",
+        "fr": "Agent de gardiennage"
+      },
+      "count": 15
+    },
+    {
+      "name": {
+        "ar": "مشغل وحدات التكرير",
+        "fr": "Opérateur de raffinerie"
+      },
+      "count": 5
+    },
+    {
+      "name": {
+        "ar": "عامل مختص",
+        "fr": "Ouvrier spécialisé"
+      },
+      "count": 3
+    },
+    {
+      "name": {
+        "ar": "سائق",
+        "fr": "Chauffeur"
+      },
+      "count": 2
+    },
+    {
+      "name": {
+        "ar": "عامل كفء في العزل الحراري والصناعي",
+        "fr": "Ouvrier qualifié en isolation thermique et industrielle"
+      },
+      "count": 1
+    },
+    {
+      "name": {
+        "ar": "عامل كفء في البناء والهندسة المدنية",
+        "fr": "Ouvrier qualifié en bâtiment et génie civil"
+      },
+      "count": 1
+    },
+    {
+      "name": {
+        "ar": "متصرف في الأرشيف",
+        "fr": "Gestionnaire d’archives"
+      },
+      "count": 1
+    },
+    {
+      "name": {
+        "ar": "مهندس في الهندسة الكيميائية والطرائق",
+        "fr": "Ingénieur en génie chimique et procédés"
+      },
+      "count": 1
+    }
+  ],
+  "levels": [
+    "school",
+    "bac",
+    "licence",
+    "engineer"
+  ],
+  "opens": "2026-12-15",
+  "closes": "2027-01-14",
+  "apply": {
+    "online": "https://recrutement-stir.com/2026/",
+    "paper": "if-invited",
+    "paperBy": [
+      "post"
+    ],
+    "steps": {
+      "ar": [
+        "اختر الصنف والخطة على موقع التسجيل. يمكن الترشح لخطة واحدة فقط.",
+        "عمّر الاستمارة بالعربية. لا يمكن تغييرها بعد التأكيد.",
+        "اطبع وصل التسجيل.",
+        "لا ترسل أي ملف ورقي الآن: يُطلب الملف فقط من المترشحين المدعوين."
+      ],
+      "fr": [
+        "Choisissez la catégorie et le poste sur le site. Une seule candidature est possible.",
+        "Remplissez le formulaire en arabe. Il n’est plus modifiable après confirmation.",
+        "Imprimez le reçu d’inscription.",
+        "N’envoyez aucun dossier papier maintenant : il est demandé seulement aux candidats convoqués."
+      ]
+    }
+  },
+  "conditions": {
+    "ar": [
+      "أعوان التنفيذ ومشغلو الوحدات: 35 سنة في 1 جانفي 2026، ويمكن التمديد إلى 40.",
+      "الأرشيف والمهندس: 40 سنة، ويمكن التمديد إلى 45.",
+      "السائق: رخص السياقة «ب» و«ج» و«د»."
+    ],
+    "fr": [
+      "Agents d’exécution et opérateurs : 35 ans au 1er janvier 2026, extensible à 40.",
+      "Archives et ingénieur : 40 ans, extensible à 45.",
+      "Chauffeur : permis B, C et D."
+    ]
+  },
+  "communique": "https://www.concours.gov.tn/P1/index31.aspx?id=407",
+  "website": "https://recrutement-stir.com/",
+  "sources": [
+    {
+      "name": "Kedma.TN",
+      "url": "https://www.kedma.tn/2026/12/concours%20STIR%202026.html"
+    },
+    {
+      "name": "Tunisie Concours",
+      "url": "https://tunisie-concours.tn/fr/concours/stir-2027-376/"
+    }
+  ],
+  "checkedAgainstNotice": false,
+  "updated": "2026-12-24"
+}

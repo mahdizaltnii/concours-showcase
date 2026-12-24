@@ -1,0 +1,103 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "وزارة العدل، الهيئة العامة للسجون والإصلاح",
+    "fr": "Ministère de la Justice, Direction générale des prisons"
+  },
+  "title": {
+    "ar": "انتداب 300 رقيب سجون وإصلاح (ذكور)",
+    "fr": "Recrutement de 300 sergents des prisons (hommes)"
+  },
+  "posts": 300,
+  "positions": [
+    {
+      "name": {
+        "ar": "رقيب سجون وإصلاح",
+        "fr": "Sergent des prisons et de la rééducation"
+      },
+      "count": 300
+    }
+  ],
+  "levels": [
+    "school"
+  ],
+  "closes": "2026-12-31",
+  "examDate": "2027-06-27",
+  "apply": {
+    "online": "https://cgpr-caporaux.justice.gov.tn/register",
+    "paper": "now",
+    "paperBy": [
+      "post"
+    ],
+    "address": {
+      "ar": "الهيئة العامة للسجون والإصلاح، نهج كمال أتاتورك، 1001 تونس",
+      "fr": "Direction générale des prisons et de la rééducation, rue Kamal Atatürk, 1001 Tunis"
+    },
+    "steps": {
+      "ar": [
+        "عمّر استمارة الترشح بالعربية على الموقع، ثم اطبعها وأمضها.",
+        "خذ الاستمارة ومطلب الترشح إلى مركز الأمن أو الحرس الوطني الراجع إليه عنوانك للتثبت والختم.",
+        "أرسل الملف كاملا بالبريد مضمون الوصول مع الإعلام بالبلوغ قبل آخر أجل. يُعتمد ختم البريد.",
+        "اكتب على الظرف: «مناظرة انتداب رقباء سجون وإصلاح لسنة 2026»."
+      ],
+      "fr": [
+        "Remplissez le formulaire en arabe sur le site, puis imprimez-le et signez-le.",
+        "Faites vérifier et tamponner le formulaire et la demande au poste de police ou de garde nationale de votre domicile.",
+        "Envoyez le dossier complet en recommandé avec accusé de réception avant la date limite. Le cachet de la poste fait foi.",
+        "Écrivez sur l’enveloppe, en arabe : « مناظرة انتداب رقباء سجون وإصلاح لسنة 2026 »."
+      ]
+    }
+  },
+  "conditions": {
+    "ar": [
+      "السن بين 20 و22 سنة في 1 جانفي 2026، مع مراعاة الاستثناءات القانونية.",
+      "إتمام السنة التاسعة من التعليم الأساسي بنجاح أو شهادة تكوين معادلة.",
+      "طول القامة 1.70 م على الأقل، وحدة البصر 15/20 على الأقل دون نظارات."
+    ],
+    "fr": [
+      "Âge : de 20 à 22 ans au 1er janvier 2026, sauf exceptions légales.",
+      "9e année de base réussie, ou certificat de formation équivalent.",
+      "Taille d’au moins 1,70 m et acuité visuelle d’au moins 15/20 sans lunettes."
+    ]
+  },
+  "documents": {
+    "ar": [
+      "مطلب ترشح بالعربية باسم وزير العدل",
+      "استمارة الترشح مطبوعة وممضاة",
+      "نسخة من بطاقة التعريف الوطنية",
+      "مضمون ولادة لم يمض عليه أكثر من 3 أشهر",
+      "صورة شمسية حديثة",
+      "نسخة مطابقة للأصل من الشهادة المدرسية ومن بطاقة أعداد الثلاثي الثالث لآخر سنة دراسية",
+      "3 ظروف بريدية تحمل طوابع وعنوان المترشح: اثنان عاديان وواحد مضمون الوصول",
+      "نسخة من شهادة حسن السيرة لمن أدى الخدمة العسكرية"
+    ],
+    "fr": [
+      "Demande en arabe adressée au ministre de la Justice",
+      "Formulaire imprimé et signé",
+      "Copie de la carte d’identité nationale",
+      "Extrait de naissance de moins de 3 mois",
+      "Photo d’identité récente",
+      "Copies certifiées du certificat scolaire et du bulletin du 3e trimestre de la dernière année",
+      "3 enveloppes timbrées à votre adresse : 2 ordinaires et 1 recommandée",
+      "Copie du certificat de bonne conduite si le service militaire a été accompli"
+    ]
+  },
+  "communique": "https://www.justice.gov.tn/fileadmin/medias/taches_courantes/recrutement/IMG-20261214-WA0020.jpg",
+  "website": "https://www.justice.gov.tn/",
+  "warning": {
+    "ar": "تختلف المصادر في طريقة تسليم الملف: بالبريد إلى الهيئة، أو لدى مركز الأمن أو الحرس. تثبت من البلاغ الرسمي.",
+    "fr": "Les sources divergent sur la remise du dossier : envoi postal à la Direction générale, ou dépôt au poste de police ou de garde nationale. Vérifiez l’avis officiel."
+  },
+  "sources": [
+    {
+      "name": "Kedma.TN",
+      "url": "https://www.kedma.tn/2026/12/Concours%20soujoun2.html"
+    },
+    {
+      "name": "Babnet",
+      "url": "https://www.babnet.net/cadredetail-341636.asp"
+    }
+  ],
+  "checkedAgainstNotice": false,
+  "updated": "2026-12-24"
+}

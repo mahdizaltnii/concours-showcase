@@ -1,0 +1,190 @@
+---
+import Base from '../layouts/Base.astro';
+import { concoursPath, homePath, publishedConcours } from '../lib/concours';
+import { daysBetween, stateOf, todayInTunis } from '../lib/dates.ts';
+import {
+  formatDay,
+  fullDay,
+  levelNames,
+  methodNames,
+  methodOf,
+  normalise,
+  relativeDays,
+  ui,
+  type Lang,
+} from '../lib/i18n';
+import { LEVELS } from '../lib/schema';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = ui[lang];
+const today = todayInTunis();
+const entries = (await publishedConcours()).filter((e) => stateOf(e.data, today) !== 'closed');
+const days = [...new Set(entries.map((e) => e.data.closes))];
+const posts = entries.reduce((sum, e) => sum + e.data.posts, 0);
+const field = 'mt-1 block h-12 w-full rounded-md border border-line bg-paper px-3 text-ink';
+---
+
+<Base
+  lang={lang}
+  title={t.homeTitle}
+  description={t.homeIntro}
+  paths={{ ar: homePath('ar'), fr: homePath('fr') }}
+>
+  <div slot="header" class="wrap grid items-end gap-8 pt-10 pb-12 md:grid-cols-[1fr_auto] md:pt-14">
+    <div>
+      <h1 class="max-w-[18ch] text-4xl leading-[1.25] font-bold md:text-5xl md:leading-[1.2]">{t.homeTitle}</h1>
+      <p class="mt-4 max-w-[52ch] text-lg">{t.homeIntro}</p>
+    </div>
+    <dl class="flex gap-10">
+      <div class="flex flex-col-reverse">
+        <dt>{t.count}</dt>
+        <dd id="count" class="font-display text-5xl leading-tight font-bold">{entries.length}</dd>
+      </div>
+      <div class="flex flex-col-reverse">
+        <dt>{t.postsTotal}</dt>
+        <dd id="posts" class="font-display text-5xl leading-tight font-bold">{posts}</dd>
+      </div>
+    </dl>
+  </div>
+
+  <div class="wrap">
+    <form id="filters" class="border-line grid gap-4 border-b py-6 md:grid-cols-3" role="search" hidden>
+      <label>{t.search}<input id="q" name="q" type="search" autocomplete="off" class={field} /></label>
+      <label
+        >{t.level}
+        <select id="level" name="level" class={field}>
+          <option value="">{t.anyLevel}</option>
+          {LEVELS.map((level) => <option value={level}>{levelNames[lang][level]}</option>)}
+        </select>
+      </label>
+      <label
+        >{t.how}
+        <select id="how" name="how" class={field}>
+          <option value="">{t.anyHow}</option>
+          {Object.entries(methodNames[lang]).map(([value, name]) => <option value={value}>{name}</option>)}
+        </select>
+      </label>
+    </form>
+
+    {
+      days.map((day) => (
+        <section class="border-line grid gap-x-10 border-b py-6 md:grid-cols-[150px_1fr] md:py-8" data-day>
+          <h2 class="flex items-baseline gap-3 md:block">
+            <span class="text-soft font-sans text-base font-normal md:block">{t.closesOn}</span>
+            <span class="text-4xl leading-tight font-bold md:block md:text-6xl">
+              {formatDay(day, lang, { day: 'numeric' })}
+            </span>
+            <span class="text-lg font-medium md:block">
+              {formatDay(day, lang, { month: 'long' })} {day.slice(0, 4)}
+            </span>
+          </h2>
+          <ul class="divide-line divide-y">
+            {entries
+              .filter((e) => e.data.closes === day)
+              .map(({ id, data: c }) => {
+                const left = daysBetween(today, c.closes);
+                return (
+                  <li
+                    class="relative py-5 md:first:pt-1 last:pb-1"
+                    data-item
+                    data-opens={c.opens}
+                    data-closes={c.closes}
+                    data-posts={c.posts}
+                    data-levels={c.levels.join(' ')}
+                    data-how={methodOf(c)}
+                    data-text={normalise(
+                      [c.organisation, c.title, ...c.positions.map((p) => p.name)]
+                        .flatMap((x) => [x.ar, x.fr])
+                        .join(' '),
+                    )}
+                  >
+                    <p class="text-soft">{c.organisation[lang]}</p>
+                    <h3 class="mt-1 text-xl leading-snug font-semibold md:text-2xl">
+                      <a
+                        href={concoursPath(id, lang)}
+                        class="hover:text-link underline-offset-4 after:absolute after:inset-0 hover:underline"
+                      >
+                        {c.title[lang]}
+                      </a>
+                    </h3>
+                    <p class="mt-2">{methodNames[lang][methodOf(c)]}</p>
+                    <p class="text-soft">
+                      {c.levels.length
+                        ? c.levels.map((l) => levelNames[lang][l]).join(lang === 'ar' ? '، ' : ', ')
+                        : t.levelUnknown}
+                    </p>
+                    <p class="mt-2 flex flex-wrap gap-x-5">
+                      <span data-left class:list={{ 'text-urgent font-semibold': left <= 7 }}>
+                        {left === 0 ? t.today : `${t.closesIn} ${relativeDays(left, lang)}`}
+                      </span>
+                      {c.opens && (
+                        <span data-opening class="text-link font-semibold" hidden={c.opens <= today}>
+                          {t.opensOn} {fullDay(c.opens, lang)}
+                        </span>
+                      )}
+                    </p>
+                  </li>
+                );
+              })}
+          </ul>
+        </section>
+      ))
+    }
+
+    <div id="none" class="py-16 text-center" hidden>
+      <p class="text-xl">{t.none}</p>
+      <button id="reset" type="button" class="bg-door mt-4 min-h-12 rounded-md px-5 text-white">{t.reset}</button>
+    </div>
+    <p id="empty" class="py-16 text-center text-xl" hidden={entries.length > 0}>{t.empty}</p>
+  </div>
+</Base>
+
+<script>
+  import { normalise } from '../lib/i18n';
+
+  const form = document.querySelector<HTMLFormElement>('#filters')!;
+  const items = [...document.querySelectorAll<HTMLElement>('[data-item]')];
+  const show = (id: string, visible: boolean) => (document.getElementById(id)!.hidden = !visible);
+
+  function render() {
+    const data = new FormData(form);
+    const words = normalise(String(data.get('q'))).split(/\s+/).filter(Boolean);
+    const level = String(data.get('level'));
+    const how = String(data.get('how'));
+    const live = items.filter((item) => item.dataset.state !== 'closed');
+
+    for (const item of items) {
+      const levels = item.dataset.levels!.split(' ').filter(Boolean);
+      item.hidden = !(
+        item.dataset.state !== 'closed' &&
+        words.every((word) => item.dataset.text!.includes(word)) &&
+        // An unknown diploma stays visible: hiding it could cost someone a chance.
+        (!level || !levels.length || levels.includes(level)) &&
+        (!how || item.dataset.how === how)
+      );
+    }
+    for (const day of document.querySelectorAll<HTMLElement>('[data-day]'))
+      day.hidden = !day.querySelector('[data-item]:not([hidden])');
+
+    const visible = items.filter((item) => !item.hidden);
+    document.getElementById('count')!.textContent = String(visible.length);
+    document.getElementById('posts')!.textContent = String(
+      visible.reduce((sum, item) => sum + Number(item.dataset.posts), 0),
+    );
+    show('filters', live.length > 0);
+    show('empty', live.length === 0);
+    show('none', live.length > 0 && visible.length === 0);
+  }
+
+  form.addEventListener('input', render);
+  form.addEventListener('submit', (event) => event.preventDefault());
+  document.getElementById('reset')!.addEventListener('click', () => {
+    form.reset();
+    render();
+  });
+  document.addEventListener('deadlines-ready', render);
+  render();
+</script>
