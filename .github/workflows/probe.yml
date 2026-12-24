@@ -1,0 +1,41 @@
+name: Probe
+on:
+  push:
+    branches: [claude/project-thread-pknn6y]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - run: |
+          probe() {
+            f=$(mktemp)
+            r=$(curl -sSL -m 25 -A 'concours-showcase-bot' -o "$f" -w '%{http_code} %{content_type} %{size_download} %{url_effective}' "$1" 2>&1 | tail -1)
+            { echo "=== $1"; echo "$r"; case "$1" in *robots.txt) head -c 900 "$f";; *) tr '\n' ' ' < "$f" | head -c 700;; esac; echo; } > "$f.out"; cat "$f.out"
+          }
+          export -f probe
+          printf '%s\n' \
+            https://www.concours.gov.tn/robots.txt \
+            'https://www.concours.gov.tn/P1/index15.aspx?id=pub' \
+            http://www.concours.gov.tn/ \
+            'https://www.concours.gov.tn/P1/index31.aspx?id=407' \
+            https://tunisie-concours.tn/robots.txt \
+            https://tunisie-concours.tn/fr/concours/ \
+            https://tunisie-concours.tn/sitemap.xml \
+            https://www.kedma.tn/robots.txt \
+            'https://www.kedma.tn/feeds/posts/default?alt=json&max-results=5' \
+            https://www.tuniscope.com/robots.txt \
+            https://www.tuniscope.com/rss \
+            https://www.babnet.net/robots.txt \
+            https://www.babnet.net/feed.php \
+            https://www.tunisienumerique.com/robots.txt \
+            https://www.tunisienumerique.com/feed/ \
+            https://www.concouret.tn/robots.txt \
+            'https://www.concouret.tn/feeds/posts/default?alt=json&max-results=5' \
+            https://www.emploi.nat.tn/robots.txt \
+            https://www.finances.gov.tn/robots.txt \
+            https://www.tunisnow.tn/robots.txt \
+            https://www.tunisnow.tn/feed/ \
+            | xargs -P 6 -I{} bash -c 'probe "$1"' _ {}
