@@ -134,34 +134,44 @@ const OLD_DAYS = 30;
 export function findNew(leads: Lead[], known: Known[], reported: string[], today: string): Finding[] {
   const seen = new Set([...reported, ...known.flatMap((k) => k.urls)].map(sameUrl));
   const oldest = new Date(Date.parse(today) - OLD_DAYS * 86_400_000).toISOString().slice(0, 10);
-  const findings: Finding[] = [];
 
+  // Group first: one website may give the deadline that another leaves out.
+  const groups: Lead[][] = [];
   for (const lead of leads) {
     const text = normalise(describe(lead));
-    // normalise() turns "نتائج" (results) into "نتايج".
-    if (!/مناظر|نتداب/.test(text) || /نتايج|نموذج/.test(text)) continue;
-    if (lead.closes ? lead.closes < today : lead.published < oldest) continue;
-    if (seen.has(sameUrl(lead.url))) continue;
-
-    const alike = known.filter(
-      (k) => shared(describe(lead), k.organisation) > 0 && !conflict(lead.closes, k.closes),
-    );
-    // Only the same organisation, number of posts and deadline is safe to leave out.
-    const mostly = (k: Known) => shared(describe(lead), k.organisation) * 2 >= tellingWords(k.organisation).size;
-    if (alike.some((k) => lead.posts === k.posts && mostly(k))) continue;
-
-    const same = findings.find(({ leads: [first] }) =>
-      Boolean(
-        first &&
-          first.posts &&
-          first.posts === lead.posts &&
-          !conflict(first.closes, lead.closes) &&
-          shared(describe(first), describe(lead)) > 0,
+    // normalise() turns "نتائج" (results) into "نتايج". "المفتوحة حاليا" marks a page that lists many concours.
+    if (!/مناظر|نتداب/.test(text) || /نتايج|نموذج|المفتوحه حاليا/.test(text)) continue;
+    const group = groups.find((others) =>
+      others.every(
+        (other) =>
+          other.source !== lead.source &&
+          other.posts !== undefined &&
+          other.posts === lead.posts &&
+          !conflict(other.closes, lead.closes) &&
+          shared(describe(other), describe(lead)) > 0,
       ),
     );
-    if (same) same.leads.push(lead);
-    else findings.push({ leads: [lead], maybe: alike.find((k) => !conflict(lead.posts, k.posts))?.id });
+    if (group) group.push(lead);
+    else groups.push([lead]);
   }
+
+  const findings = groups.flatMap((group): Finding[] => {
+    const closes = group.find((lead) => lead.closes)?.closes;
+    const posts = group.find((lead) => lead.posts)?.posts;
+    if (closes ? closes < today : group.every((lead) => lead.published < oldest)) return [];
+    if (group.some((lead) => seen.has(sameUrl(lead.url)))) return [];
+
+    const text = group.map(describe).join(' ');
+    const alike = known.filter(
+      (k) =>
+        shared(text, k.organisation) * 2 >= tellingWords(k.organisation).size &&
+        !conflict(closes, k.closes) &&
+        !conflict(posts, k.posts),
+    );
+    // Only the same organisation and number of posts is safe to leave out.
+    if (alike.some((k) => posts === k.posts)) return [];
+    return [{ leads: group, maybe: alike[0]?.id }];
+  });
   const day = (f: Finding) => f.leads.find((l) => l.closes)?.closes ?? '9999';
   return findings.sort((a, b) => day(a).localeCompare(day(b)));
 }

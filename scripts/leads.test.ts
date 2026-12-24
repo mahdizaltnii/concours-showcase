@@ -22,6 +22,7 @@ test('reads deadlines and post counts from real titles', () => {
   assert.equal(deadlineIn(navy), '2026-12-31');
   assert.equal(deadlineIn('مناظرة انتداب 152 ضابط إصلاح أخر اجل للتسجيل 31 ديسمبر 2026'), '2026-12-31');
   assert.equal(postsIn('مناظرة وزارة التربية لإنتداب عدد 50 تقني بعنوان 2026'), 50);
+  assert.equal(postsIn('مناظرة لانتداب عـدد 30 عـونا'), 30);
   assert.equal(postsIn('مناظرة للانتداب بعنوان سنة 2026'), undefined);
   assert.equal(deadlineIn('مناظرة وزارة الصحة'), undefined);
 });
@@ -56,6 +57,7 @@ test('skips closed, old, reported and irrelevant entries', () => {
     lead({ published: '2026-10-01' }),
     lead({ url: 'https://a.tn/seen%20one' }),
     lead({ title: 'النتائج النهائية لمناظرة STEG' }),
+    lead({ title: 'كل مناظرات البلديات المفتوحة حاليا' }),
     lead({ title: 'أخبار عامة' }),
   ];
   assert.deepEqual(findNew(skipped, [], ['https://a.tn/seen one'], today), []);
@@ -75,10 +77,18 @@ test('leaves out a concours that is on the site, but only when sure', () => {
 
 test('puts the same concours from two websites on one line', () => {
   const found = findNew(
-    [lead({ posts: 65, closes: '2027-01-21' }), lead({ posts: 65, url: 'https://b.tn/1' }), lead({ posts: 40, url: 'https://c.tn/1' })],
+    [lead({ posts: 65, closes: '2027-01-21' }), lead({ posts: 65, url: 'https://b.tn/1', source: 'B' }), lead({ posts: 40, url: 'https://c.tn/1', source: 'C' })],
     [], [], today,
   );
   assert.deepEqual(found.map((f) => f.leads.length), [2, 1]);
+  // Two entries on one website are two concours, even when they look alike.
+  assert.equal(findNew([lead({ posts: 6 }), lead({ posts: 6, url: 'https://a.tn/2' })], [], [], today).length, 2);
+});
+
+test('what one website says about a concours applies to the others', () => {
+  const other = lead({ posts: 65, url: 'https://b.tn/1', source: 'B' });
+  assert.deepEqual(findNew([lead({ posts: 65, closes: '2026-12-21' }), other], [], [], today), []);
+  assert.deepEqual(findNew([lead({ posts: 65 }), other], [], ['https://a.tn/1'], today), []);
 });
 
 test('a title from another website cannot add links or mentions', () => {
