@@ -9,7 +9,7 @@
   "scripts": {
     "dev": "astro dev",
     "check": "astro check",
-    "test": "node --test \"src/**/*.test.ts\"",
+    "test": "node --test \"{src,scripts}/**/*.test.ts\"",
     "build": "astro build",
     "preview": "astro preview"
   },

@@ -1,0 +1,30 @@
+name: Find new concours
+
+on:
+  schedule:
+    # 7:20 in the morning in Tunisia.
+    - cron: '20 6 * * *'
+  workflow_dispatch:
+  pull_request:
+    # Only prints what it would list.
+    paths: ['scripts/**', '.github/workflows/find-concours.yml']
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: find-concours-${{ github.event_name }}
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node scripts/find-concours.ts ${{ github.event_name == 'pull_request' && '--dry-run' || '' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
