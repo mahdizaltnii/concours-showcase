@@ -71,6 +71,8 @@ test('leaves out a concours that is on the site, but only when sure', () => {
   assert.deepEqual(findNew([lead({ title, url: 'https://www.kedma.tn/2026/12/concours STIR 2026.html' })], [stir], [], today), []);
 
   assert.equal(findNew([{ ...same, posts: undefined }], [stir], [], today)[0]?.maybe, 'stir-2026');
+  const other = { ...stir, id: 'other', organisation: 'الشركة التونسية للكهرباء والتكرير', urls: [] };
+  assert.equal(findNew([{ ...same, posts: undefined }], [other, stir], [], today)[0]?.maybe, 'stir-2026');
   assert.equal(findNew([{ ...same, posts: 12 }], [stir], [], today)[0]?.maybe, undefined);
   assert.equal(findNew([{ ...same, closes: '2027-03-01' }], [stir], [], today).length, 1);
 });

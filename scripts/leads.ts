@@ -168,6 +168,7 @@ export function findNew(leads: Lead[], known: Known[], reported: string[], today
         !conflict(closes, k.closes) &&
         !conflict(posts, k.posts),
     );
+    alike.sort((a, b) => shared(text, b.organisation) - shared(text, a.organisation));
     // Only the same organisation and number of posts is safe to leave out.
     if (alike.some((k) => posts === k.posts)) return [];
     return [{ leads: group, maybe: alike[0]?.id }];
