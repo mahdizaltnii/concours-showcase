@@ -1,0 +1,83 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "وزارة الدفاع الوطني",
+    "fr": "Ministère de la Défense nationale"
+  },
+  "title": {
+    "ar": "انتداب 11 أستاذا مساعدا للتعليم العالي العسكري",
+    "fr": "Recrutement de 11 maîtres assistants de l’enseignement supérieur militaire"
+  },
+  "posts": 11,
+  "positions": [
+    {
+      "name": {
+        "ar": "الأكاديمية العسكرية ومركز البحوث العسكرية",
+        "fr": "Académie militaire et Centre de recherche militaire"
+      },
+      "count": 5
+    },
+    {
+      "name": {
+        "ar": "الأكاديمية البحرية",
+        "fr": "Académie navale"
+      },
+      "count": 4
+    },
+    {
+      "name": {
+        "ar": "مدرسة الطيران ببرج العامري",
+        "fr": "École de l’air de Borj El Amri"
+      },
+      "count": 2
+    }
+  ],
+  "levels": [
+    "doctorate"
+  ],
+  "closes": "2026-12-31",
+  "apply": {
+    "paper": "now",
+    "paperBy": [
+      "in-person"
+    ],
+    "address": {
+      "ar": "مكتب الضبط بإدارة التعليم العالي العسكري والبحث العلمي، القاعدة العسكرية بالعوينة",
+      "fr": "Bureau d’ordre de la Direction de l’enseignement supérieur militaire et de la recherche scientifique, base militaire d’El Aouina"
+    },
+    "steps": {
+      "ar": [
+        "نزّل مطلب الترشح وقائمة الوثائق والتصريح على الشرف من البلاغ.",
+        "اختر اختصاصا واحدا فقط.",
+        "أودع الملف بنفسك أو عن طريق وكيل له توكيل رسمي، من الاثنين إلى الجمعة، من 8:30 إلى 13:00.",
+        "أمضِ في دفتر الترشحات عند الإيداع."
+      ],
+      "fr": [
+        "Téléchargez dans l’avis la demande, la liste des pièces et la déclaration sur l’honneur.",
+        "Choisissez une seule spécialité.",
+        "Déposez le dossier vous-même ou par un mandataire muni d’une procuration légalisée, du lundi au vendredi de 8 h 30 à 13 h.",
+        "Signez le registre des candidatures lors du dépôt."
+      ]
+    }
+  },
+  "conditions": {
+    "ar": [
+      "الشهادة الوطنية للدكتوراه أو شهادة معادلة.",
+      "السن: 40 سنة على أقصى تقدير في 1 جانفي 2026، مع مراعاة الاستثناءات القانونية."
+    ],
+    "fr": [
+      "Doctorat national ou diplôme équivalent.",
+      "Âge : 40 ans au maximum au 1er janvier 2026, sauf exceptions légales."
+    ]
+  },
+  "communique": "https://defense.tn/%d9%85%d9%86%d8%a7%d8%b8%d8%b1%d8%a9-%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1%d8%a7%d8%aa-%d9%88%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d8%a7%d9%84%d9%85-2/",
+  "website": "https://www.defense.tn",
+  "sources": [
+    {
+      "name": "Tunisie Concours",
+      "url": "https://tunisie-concours.tn/fr/concours/ministere-defense-2026-368/"
+    }
+  ],
+  "checkedAgainstNotice": true,
+  "updated": "2026-12-24"
+}

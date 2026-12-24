@@ -99,19 +99,23 @@ export const ui = {
 export const levelNames: Record<Lang, Record<(typeof LEVELS)[number], string>> = {
   ar: {
     school: 'أقل من البكالوريا',
+    vocational: 'شهادة تكوين مهني (CAP أو BTP)',
     bac: 'البكالوريا',
     technician: 'تقني سام',
     licence: 'إجازة أو أستاذية',
     master: 'ماجستير',
     engineer: 'مهندس',
+    doctorate: 'دكتوراه',
   },
   fr: {
     school: 'Avant le bac',
+    vocational: 'CAP ou BTP',
     bac: 'Bac',
     technician: 'Technicien supérieur',
     licence: 'Licence ou maîtrise',
     master: 'Master',
     engineer: 'Ingénieur',
+    doctorate: 'Doctorat',
   },
 };
 

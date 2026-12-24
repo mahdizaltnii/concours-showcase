@@ -6,14 +6,14 @@
   },
   "title": {
     "ar": "انتداب 300 رقيب سجون وإصلاح (ذكور)",
-    "fr": "Recrutement de 300 sergents des prisons (hommes)"
+    "fr": "Recrutement de 300 caporaux des prisons (hommes)"
   },
   "posts": 300,
   "positions": [
     {
       "name": {
         "ar": "رقيب سجون وإصلاح",
-        "fr": "Sergent des prisons et de la rééducation"
+        "fr": "Caporal des prisons et de la rééducation"
       },
       "count": 300
     }

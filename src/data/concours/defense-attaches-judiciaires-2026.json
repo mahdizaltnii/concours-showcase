@@ -1,0 +1,86 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "وزارة الدفاع الوطني، إدارة القضاء العسكري",
+    "fr": "Ministère de la Défense nationale, Direction de la justice militaire"
+  },
+  "title": {
+    "ar": "انتداب 4 ملحقين قضائيين عسكريين",
+    "fr": "Recrutement de 4 attachés judiciaires militaires"
+  },
+  "posts": 4,
+  "positions": [
+    {
+      "name": {
+        "ar": "ملحق قضائي عسكري برتبة ملازم أول",
+        "fr": "Attaché judiciaire militaire, grade de lieutenant"
+      },
+      "count": 4
+    }
+  ],
+  "levels": [
+    "master"
+  ],
+  "opens": "2026-12-04",
+  "closes": "2026-12-25",
+  "examDate": "2027-04-06",
+  "apply": {
+    "paper": "now",
+    "paperBy": [
+      "post",
+      "in-person"
+    ],
+    "address": {
+      "ar": "مكتب الضبط بإدارة القضاء العسكري، مفتاح سعد الله، باب سعدون، 1029 تونس",
+      "fr": "Bureau d’ordre de la Direction de la justice militaire, Mefteh Saadallah, Bab Saadoun, 1029 Tunis"
+    },
+    "steps": {
+      "ar": [
+        "جهّز الملف كاملا: الملفات المنقوصة أو المتأخرة مرفوضة.",
+        "أودعه مباشرة بمكتب الضبط، أو أرسله بالبريد مضمون الوصول مع الإعلام بالبلوغ."
+      ],
+      "fr": [
+        "Préparez un dossier complet : les dossiers incomplets ou en retard sont rejetés.",
+        "Déposez-le au bureau d’ordre, ou envoyez-le en recommandé avec accusé de réception."
+      ]
+    }
+  },
+  "conditions": {
+    "ar": [
+      "ماجستير بحث أو شهادة الدراسات المعمقة على الأقل في القانون، أو ما يعادلها.",
+      "السن: من 22 إلى 40 سنة في تاريخ المناظرة."
+    ],
+    "fr": [
+      "Mastère de recherche ou DEA au minimum en droit, ou équivalent.",
+      "Âge : de 22 à 40 ans à la date du concours."
+    ]
+  },
+  "documents": {
+    "ar": [
+      "مطلب ترشح باسم وزير الدفاع الوطني",
+      "سيرة ذاتية",
+      "نسخة من بطاقة التعريف الوطنية",
+      "نسخ من الشهائد وكشوف الأعداد",
+      "3 ظروف بريدية تحمل طوابع وعنوان المترشح",
+      "شهادة طبية من مؤسسة استشفائية عمومية"
+    ],
+    "fr": [
+      "Demande adressée au ministre de la Défense nationale",
+      "CV",
+      "Copie de la carte d’identité nationale",
+      "Copies des diplômes et relevés de notes",
+      "3 enveloppes timbrées à votre adresse",
+      "Certificat médical d’un établissement hospitalier public"
+    ]
+  },
+  "communique": "https://defense.tn/%d9%85%d9%86%d8%a7%d8%b8%d8%b1%d8%a9-%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1%d8%a7%d8%aa-%d9%84%d8%a7%d9%86%d8%aa%d8%af%d8%a7%d8%a8-%d8%a3%d8%b1/",
+  "website": "https://www.defense.tn",
+  "sources": [
+    {
+      "name": "Tunisie Concours",
+      "url": "https://tunisie-concours.tn/fr/concours/ministere-defense-2026-355/"
+    }
+  ],
+  "checkedAgainstNotice": true,
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,108 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "وزارة الدفاع الوطني",
+    "fr": "Ministère de la Défense nationale"
+  },
+  "title": {
+    "ar": "انتداب 33 ضابطا برتبة ملازم أول من حاملي الماجستير",
+    "fr": "Recrutement de 33 lieutenants, diplôme de master"
+  },
+  "posts": 33,
+  "positions": [
+    {
+      "name": {
+        "ar": "قانون عام",
+        "fr": "Droit public"
+      },
+      "count": 6
+    },
+    {
+      "name": {
+        "ar": "مالية",
+        "fr": "Finance"
+      },
+      "count": 3
+    },
+    {
+      "name": {
+        "ar": "محاسبة",
+        "fr": "Comptabilité"
+      },
+      "count": 3
+    },
+    {
+      "name": {
+        "ar": "جودة وسلامة وبيئة",
+        "fr": "Qualité, sécurité et environnement"
+      },
+      "count": 3
+    },
+    {
+      "name": {
+        "ar": "اختصاصات أخرى (القائمة في البلاغ)",
+        "fr": "Autres spécialités (liste dans l’avis)"
+      },
+      "count": 18
+    }
+  ],
+  "levels": [
+    "master"
+  ],
+  "opens": "2026-12-01",
+  "closes": "2026-12-31",
+  "examDate": "2027-03-01",
+  "apply": {
+    "online": "https://rec-msr.defense.tn/inscription",
+    "paper": "if-invited",
+    "paperBy": [
+      "in-person"
+    ],
+    "steps": {
+      "ar": [
+        "اختر اختصاصا واحدا فقط، مطابقا لشهادتك.",
+        "عمّر الاستمارة وحمّل نسخا رقمية من الشهادة وبطاقات الأعداد، ومن بطاقة السراح إن وجدت.",
+        "اطبع نسخة من الاستمارة.",
+        "تابع موقع الوزارة: إذا تمت دعوتك، قدّم الملف الورقي والوثائق الأصلية بنفسك في الموعد المحدد."
+      ],
+      "fr": [
+        "Choisissez une seule spécialité, qui correspond à votre diplôme.",
+        "Remplissez le formulaire et joignez les copies numériques du diplôme, des relevés de notes et de la carte de libération éventuelle.",
+        "Imprimez une copie du formulaire.",
+        "Suivez le site du ministère : si vous êtes convoqué, apportez vous-même le dossier papier et les originaux à la date indiquée."
+      ]
+    }
+  },
+  "conditions": {
+    "ar": [
+      "الشهادة الوطنية للماجستير أو شهادة معادلة، في الاختصاص المطلوب.",
+      "السن: 40 سنة على أقصى تقدير في غرة جانفي من سنة المناظرة، مع مراعاة الاستثناءات القانونية.",
+      "طول القامة: 1.67 م على الأقل للرجال و1.60 م للنساء.",
+      "قبول العمل بكامل تراب الجمهورية."
+    ],
+    "fr": [
+      "Diplôme national de master ou équivalent, dans la spécialité demandée.",
+      "Âge : 40 ans au maximum au 1er janvier de l’année du concours, sauf exceptions légales.",
+      "Taille : au moins 1,67 m pour les hommes et 1,60 m pour les femmes.",
+      "Accepter de travailler partout en Tunisie."
+    ]
+  },
+  "communique": "https://defense.tn/%d9%85%d9%86%d8%a7%d8%b8%d8%b1%d8%a9-%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d8%a5%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1%d8%a7%d8%aa-%d9%84-11/",
+  "website": "https://www.defense.tn",
+  "sources": [
+    {
+      "name": "Ministère de la Défense nationale",
+      "url": "https://defense.tn/%d9%85%d9%86%d8%a7%d8%b8%d8%b1%d8%a9-%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d8%a5%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1%d8%a7%d8%aa-%d9%84-11/"
+    },
+    {
+      "name": "Kedma.TN",
+      "url": "https://www.kedma.tn/2026/12/defense.tn-concours.html"
+    },
+    {
+      "name": "Tunisie Concours",
+      "url": "https://tunisie-concours.tn/fr/concours/ministere-defense-2026-357/"
+    }
+  ],
+  "checkedAgainstNotice": true,
+  "updated": "2026-12-24"
+}

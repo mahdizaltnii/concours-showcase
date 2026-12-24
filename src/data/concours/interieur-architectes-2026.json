@@ -1,0 +1,76 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "وزارة الداخلية",
+    "fr": "Ministère de l’Intérieur"
+  },
+  "title": {
+    "ar": "انتداب 166 مهندسا معماريا أول لفائدة البلديات",
+    "fr": "Recrutement de 166 architectes principaux pour les municipalités"
+  },
+  "posts": 166,
+  "positions": [
+    {
+      "name": {
+        "ar": "مهندس معماري أول، موزعون على 161 بلدية",
+        "fr": "Ingénieur architecte principal, dans 161 municipalités"
+      },
+      "count": 166
+    }
+  ],
+  "levels": [
+    "engineer"
+  ],
+  "opens": "2026-12-10",
+  "closes": "2026-12-30",
+  "examDate": "2027-01-29",
+  "apply": {
+    "online": "https://recrutementdaf.interieur.gov.tn/Daaf/home",
+    "paper": "if-invited",
+    "steps": {
+      "ar": [
+        "عمّر الاستمارة على موقع التسجيل وراجعها جيدا.",
+        "نزّل الاستمارة واحتفظ بها.",
+        "انتظر البلاغ الذي يحدد الوثائق والمكان والأجل قبل إرسال أي ملف ورقي."
+      ],
+      "fr": [
+        "Remplissez le formulaire sur le site d’inscription et relisez-le.",
+        "Téléchargez le formulaire et gardez-le.",
+        "Attendez l’avis qui fixera les pièces, le lieu et le délai avant d’envoyer un dossier papier."
+      ]
+    }
+  },
+  "conditions": {
+    "ar": [
+      "الشهادة الوطنية لمهندس معماري أو شهادة معادلة.",
+      "الترسيم بجدول عمادة المهندسين المعماريين.",
+      "السن: 40 سنة على أقصى تقدير، مع مراعاة الاستثناءات القانونية."
+    ],
+    "fr": [
+      "Diplôme national d’architecte ou équivalent.",
+      "Inscription au tableau de l’Ordre des architectes.",
+      "Âge : 40 ans au maximum, sauf exceptions légales."
+    ]
+  },
+  "warning": {
+    "ar": "تختلف المصادر: يذكر أحدها إرسال ملف ورقي إلى الوزارة، ويقول مصدران إنه يُطلب لاحقا فقط. راجع البلاغ الرسمي.",
+    "fr": "Les sources divergent : l’une parle d’un dossier papier à envoyer au ministère, deux autres disent qu’il sera demandé plus tard. Vérifiez l’avis officiel."
+  },
+  "website": "https://recrutementdaf.interieur.gov.tn/Daaf/home",
+  "sources": [
+    {
+      "name": "Tuniscope",
+      "url": "https://www.tuniscope.com/article/446564/arabe/actu-arabe/concours-134614"
+    },
+    {
+      "name": "Kedma.TN",
+      "url": "https://www.kedma.tn/2026/12/concours-ministere-interieur-166-architectes-2026.html"
+    },
+    {
+      "name": "La Presse",
+      "url": "https://www.lapresse.tn/2026/11/21/municipalites-le-ministere-de-linterieur-recrute-166-ingenieurs-architectes/"
+    }
+  ],
+  "checkedAgainstNotice": false,
+  "updated": "2026-12-24"
+}

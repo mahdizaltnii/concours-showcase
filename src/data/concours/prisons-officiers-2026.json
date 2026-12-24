@@ -1,0 +1,103 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "وزارة العدل، الهيئة العامة للسجون والإصلاح",
+    "fr": "Ministère de la Justice, Direction générale des prisons"
+  },
+  "title": {
+    "ar": "انتداب 152 ضابط إصلاح",
+    "fr": "Recrutement de 152 officiers des prisons"
+  },
+  "posts": 152,
+  "positions": [
+    {
+      "name": {
+        "ar": "ضابط إصلاح، في عدة اختصاصات",
+        "fr": "Officier de rééducation, dans plusieurs spécialités"
+      },
+      "count": 152
+    }
+  ],
+  "levels": [
+    "technician"
+  ],
+  "closes": "2026-12-31",
+  "examDate": "2027-03-28",
+  "apply": {
+    "online": "https://officier.justice.gov.tn/register",
+    "paper": "now",
+    "paperBy": [
+      "post"
+    ],
+    "address": {
+      "ar": "الهيئة العامة للسجون والإصلاح، نهج كمال أتاتورك، نهج جان جوريس، 1001 تونس",
+      "fr": "Direction générale des prisons et de la rééducation, rue Kamal Atatürk, rue Jean Jaurès, 1001 Tunis"
+    },
+    "steps": {
+      "ar": [
+        "عمّر الاستمارة بالعربية على الموقع، ثم اطبعها وأمضها.",
+        "اختم مطلب الترشح بمركز الأمن أو الحرس الوطني الراجع إليه عنوانك.",
+        "أرسل الملف كاملا بالبريد مضمون الوصول مع الإعلام بالبلوغ. من الأفضل أن يصل قبل 31 ديسمبر.",
+        "اكتب على الظرف: «مناظرة انتداب ضباط إصلاح لسنة 2026»."
+      ],
+      "fr": [
+        "Remplissez le formulaire en arabe sur le site, puis imprimez-le et signez-le.",
+        "Faites tamponner la demande au poste de police ou de garde nationale de votre domicile.",
+        "Envoyez le dossier complet en recommandé avec accusé de réception, de préférence pour qu’il arrive avant le 31 décembre.",
+        "Écrivez sur l’enveloppe, en arabe : « مناظرة انتداب ضباط إصلاح لسنة 2026 »."
+      ]
+    }
+  },
+  "conditions": {
+    "ar": [
+      "شهادة تقني سام أو ختم المرحلة الأولى من التعليم العالي في أحد الاختصاصات المطلوبة، أو ما يعادلها.",
+      "السن: من 20 إلى 25 سنة في 1 جانفي 2026، مع مراعاة الاستثناءات القانونية.",
+      "طول القامة: 1.70 م على الأقل للرجال و1.65 م للنساء.",
+      "حدة البصر 15/20 على الأقل دون نظارات."
+    ],
+    "fr": [
+      "Diplôme de technicien supérieur ou de premier cycle universitaire dans une spécialité demandée, ou équivalent.",
+      "Âge : de 20 à 25 ans au 1er janvier 2026, sauf exceptions légales.",
+      "Taille : au moins 1,70 m pour les hommes et 1,65 m pour les femmes.",
+      "Acuité visuelle d’au moins 15/20 sans lunettes."
+    ]
+  },
+  "documents": {
+    "ar": [
+      "مطلب ترشح بالعربية باسم وزير العدل، مختوم",
+      "الاستمارة مطبوعة وممضاة",
+      "نسخة من بطاقة التعريف الوطنية",
+      "مضمون ولادة وبطاقة عدد 3، لم يمض عليهما أكثر من 3 أشهر",
+      "صورة شمسية حديثة",
+      "نسخة مطابقة للأصل من الشهادة، مع المعادلة عند الاقتضاء",
+      "3 ظروف بريدية تحمل عنوان المترشح: اثنان عاديان وواحد مضمون الوصول"
+    ],
+    "fr": [
+      "Demande en arabe adressée au ministre de la Justice, tamponnée",
+      "Formulaire imprimé et signé",
+      "Copie de la carte d’identité nationale",
+      "Extrait de naissance et bulletin n° 3 de moins de 3 mois",
+      "Photo d’identité récente",
+      "Copie certifiée du diplôme, avec l’équivalence si nécessaire",
+      "3 enveloppes à votre adresse : 2 ordinaires et 1 recommandée"
+    ]
+  },
+  "warning": {
+    "ar": "لم نتمكن من تأكيد الشروط في البلاغ الرسمي. تختلف المصادر في توزيع الاختصاصات، وفي اعتماد ختم البريد أو تاريخ الوصول في آخر أجل.",
+    "fr": "Nous n’avons pas pu confirmer les conditions dans l’avis officiel. Les sources divergent sur la répartition des spécialités et sur la date retenue : cachet de la poste ou arrivée du dossier."
+  },
+  "communique": "https://www.justice.gov.tn/index.php?id=191&tx_ttnews%5Btt_news%5D=5303",
+  "website": "https://www.justice.gov.tn/",
+  "sources": [
+    {
+      "name": "Kedma.TN",
+      "url": "https://www.kedma.tn/2026/12/Concours%20soujoun1.html"
+    },
+    {
+      "name": "Orientini",
+      "url": "https://www.orientini.com/AR/Annonces_Orientation_Formation_Emploi/18687/%D9%85%D9%86%D8%A7%D8%B8%D8%B1%D8%A9-%D8%A5%D9%86%D8%AA%D8%AF%D8%A7%D8%A8-%D8%B6%D8%A8%D8%A7%D8%B7-%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%A8%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D9%84%D8%B3%D9%86%D8%A9-2026"
+    }
+  ],
+  "checkedAgainstNotice": false,
+  "updated": "2026-12-24"
+}
