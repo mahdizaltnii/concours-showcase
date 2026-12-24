@@ -1,0 +1,100 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "وزارة الشباب والرياضة",
+    "fr": "Ministère de la Jeunesse et des Sports"
+  },
+  "title": {
+    "ar": "انتداب 82 عاملا",
+    "fr": "Recrutement de 82 ouvriers"
+  },
+  "posts": 82,
+  "positions": [
+    {
+      "name": {
+        "ar": "عامل صنف 1 (تنظيف، حراسة، نقل وشحن)",
+        "fr": "Ouvrier de catégorie 1 (nettoyage, gardiennage, manutention)"
+      }
+    },
+    {
+      "name": {
+        "ar": "عامل صنف 5 (ميكانيك، كهرباء، سباكة، نجارة، بستنة وغيرها)",
+        "fr": "Ouvrier de catégorie 5 (mécanique, électricité, plomberie, menuiserie, jardinage, etc.)"
+      }
+    }
+  ],
+  "levels": [
+    "school",
+    "vocational"
+  ],
+  "closes": "2026-12-31",
+  "apply": {
+    "paper": "now",
+    "paperBy": [
+      "post",
+      "in-person"
+    ],
+    "address": {
+      "ar": "وزارة الشباب والرياضة، مكتب الضبط المركزي، شارع محمد علي عقيد، 1003 تونس",
+      "fr": "Ministère de la Jeunesse et des Sports, bureau d’ordre central, avenue Mohamed Ali Akid, 1003 Tunis"
+    },
+    "steps": {
+      "ar": [
+        "نزّل استمارة الصنف 1 أو الصنف 5 من موقع الوزارة، عمّرها وأمضها.",
+        "ترشح لاختصاص واحد فقط.",
+        "أودع الملف بمكتب الضبط أو أرسله بالبريد مضمون الوصول.",
+        "اكتب على الظرف «لا يفتح» واسم المناظرة."
+      ],
+      "fr": [
+        "Téléchargez le formulaire de la catégorie 1 ou 5 sur le site du ministère, remplissez-le et signez-le.",
+        "Postulez pour une seule spécialité.",
+        "Déposez le dossier au bureau d’ordre ou envoyez-le en recommandé.",
+        "Écrivez sur l’enveloppe « لا يفتح » (ne pas ouvrir) et le nom du concours."
+      ]
+    }
+  },
+  "conditions": {
+    "ar": [
+      "السن: من 18 إلى 40 سنة في 1 جانفي 2026، مع مراعاة الاستثناءات القانونية.",
+      "الصنف 5: شهادة تكوين أو كفاءة مهنية في الاختصاص."
+    ],
+    "fr": [
+      "Âge : de 18 à 40 ans au 1er janvier 2026, sauf exceptions légales.",
+      "Catégorie 5 : diplôme de formation ou certificat d’aptitude professionnelle dans la spécialité."
+    ]
+  },
+  "documents": {
+    "ar": [
+      "استمارة الترشح ممضاة",
+      "نسخة من بطاقة التعريف الوطنية",
+      "نسخة من الشهادة المدرسية",
+      "نسخة من شهادة التكوين أو الكفاءة المهنية",
+      "شهادة خبرة إن وجدت"
+    ],
+    "fr": [
+      "Formulaire signé",
+      "Copie de la carte d’identité nationale",
+      "Copie du certificat scolaire",
+      "Copie du diplôme de formation ou du certificat d’aptitude",
+      "Attestation d’expérience, si vous en avez"
+    ]
+  },
+  "warning": {
+    "ar": "موقع الوزارة يؤكد المناظرة وعدد الخطط، لكن آخر أجل والعنوان والشروط من مصدر واحد. تثبت منها في البلاغ الرسمي.",
+    "fr": "Le site du ministère confirme le concours et le nombre de postes, mais la date limite, l’adresse et les conditions viennent d’une seule source. Vérifiez-les dans l’avis officiel."
+  },
+  "communique": "https://www.mjs.tn/images/pdf/conc-employers_12-26.pdf",
+  "website": "https://www.mjs.tn/index.php/ar/",
+  "sources": [
+    {
+      "name": "Ministère de la Jeunesse et des Sports",
+      "url": "https://www.mjs.tn/index.php/ar/"
+    },
+    {
+      "name": "Kedma.TN",
+      "url": "https://www.kedma.tn/2026/12/concours-ministere-jeunesse-sport-82-agents-2026.html"
+    }
+  ],
+  "checkedAgainstNotice": false,
+  "updated": "2026-12-24"
+}

@@ -9,7 +9,7 @@ const day = z.iso.date();
 const link = z.url({ protocol: /^https?$/ });
 
 /** Lowest to highest. A concours lists every level it recruits at. */
-export const LEVELS = ['school', 'bac', 'technician', 'licence', 'master', 'engineer'] as const;
+export const LEVELS = ['school', 'vocational', 'bac', 'technician', 'licence', 'master', 'engineer', 'doctorate'] as const;
 
 export const concoursSchema = z
   .object({
@@ -46,7 +46,7 @@ export const concoursSchema = z
     communique: link.optional(),
     website: link.optional(),
     sources: z.array(z.object({ name: z.string().min(1), url: link }).strict()).min(1),
-    /** True once a person has compared the entry with the official notice. */
+    /** True once the deadline, posts, conditions and steps match the official notice. */
     checkedAgainstNotice: z.boolean(),
     updated: day,
   })

@@ -1,0 +1,169 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "الديوان الوطني للزيت",
+    "fr": "Office national de l’huile (ONH)"
+  },
+  "title": {
+    "ar": "انتداب 30 عونا وإطارا",
+    "fr": "Recrutement de 30 agents et cadres"
+  },
+  "posts": 30,
+  "positions": [
+    {
+      "name": {
+        "ar": "عامل",
+        "fr": "Ouvrier"
+      },
+      "count": 8
+    },
+    {
+      "name": {
+        "ar": "تقني سام في الصناعات الغذائية",
+        "fr": "Technicien supérieur en industries alimentaires"
+      },
+      "count": 6
+    },
+    {
+      "name": {
+        "ar": "متصرف في المحاسبة أو المالية",
+        "fr": "Administrateur en comptabilité ou finance"
+      },
+      "count": 3
+    },
+    {
+      "name": {
+        "ar": "حارس",
+        "fr": "Gardien"
+      },
+      "count": 3
+    },
+    {
+      "name": {
+        "ar": "أمين مخزن درجة أولى",
+        "fr": "Magasinier de première classe"
+      },
+      "count": 2
+    },
+    {
+      "name": {
+        "ar": "مهندس أول في الصناعات الغذائية",
+        "fr": "Ingénieur principal en industries alimentaires"
+      },
+      "count": 1
+    },
+    {
+      "name": {
+        "ar": "ملحق إدارة",
+        "fr": "Attaché d’administration"
+      },
+      "count": 1
+    },
+    {
+      "name": {
+        "ar": "سائق شاحنة",
+        "fr": "Chauffeur de camion"
+      },
+      "count": 1
+    },
+    {
+      "name": {
+        "ar": "سائق سيارة",
+        "fr": "Chauffeur de voiture"
+      },
+      "count": 1
+    },
+    {
+      "name": {
+        "ar": "عون تقني في الكهرباء أو الإلكترونيك",
+        "fr": "Agent technique en électricité ou électronique"
+      },
+      "count": 1
+    },
+    {
+      "name": {
+        "ar": "مستكتب",
+        "fr": "Commis"
+      },
+      "count": 1
+    },
+    {
+      "name": {
+        "ar": "عامل مختص",
+        "fr": "Ouvrier spécialisé"
+      },
+      "count": 1
+    },
+    {
+      "name": {
+        "ar": "عون تنظيف",
+        "fr": "Agent de nettoyage"
+      },
+      "count": 1
+    }
+  ],
+  "levels": [
+    "school",
+    "vocational",
+    "bac",
+    "technician",
+    "licence",
+    "engineer"
+  ],
+  "opens": "2026-11-30",
+  "closes": "2026-12-29",
+  "apply": {
+    "online": "https://www.onh.com.tn/?p=1871",
+    "paper": "if-invited",
+    "paperBy": [
+      "post",
+      "in-person"
+    ],
+    "address": {
+      "ar": "الديوان الوطني للزيت، 10 شارع محمد الخامس، 1001 تونس",
+      "fr": "Office national de l’huile, 10 avenue Mohamed V, 1001 Tunis"
+    },
+    "steps": {
+      "ar": [
+        "سجّل على موقع الديوان قبل الساعة الخامسة مساء من يوم 29 ديسمبر. يمكن الترشح لخطة واحدة فقط.",
+        "راجع معطياتك قبل التأكيد: لا يمكن تغييرها بعد ذلك.",
+        "احتفظ برقم التسجيل واطبع الاستمارة.",
+        "إذا وصلتك دعوة، أرسل الملف الورقي في أجل 15 يوما."
+      ],
+      "fr": [
+        "Inscrivez-vous sur le site de l’ONH avant 17 h le 29 décembre. Une seule candidature est possible.",
+        "Vérifiez vos données avant de confirmer : elles ne sont plus modifiables ensuite.",
+        "Gardez le numéro d’inscription et imprimez le formulaire.",
+        "Si vous êtes convoqué, envoyez le dossier papier sous 15 jours."
+      ]
+    }
+  },
+  "conditions": {
+    "ar": [
+      "المهندس والمتصرف والتقني السامي وملحق الإدارة: 40 سنة على أقصى تقدير في 1 جانفي 2026.",
+      "بقية الخطط: 35 سنة على أقصى تقدير، مع مراعاة الاستثناءات القانونية."
+    ],
+    "fr": [
+      "Ingénieur, administrateur, technicien supérieur et attaché : 40 ans au maximum au 1er janvier 2026.",
+      "Autres postes : 35 ans au maximum, sauf exceptions légales."
+    ]
+  },
+  "communique": "https://www.concours.gov.tn/P1/index31.aspx?id=390",
+  "website": "https://www.onh.com.tn",
+  "sources": [
+    {
+      "name": "Kedma.TN",
+      "url": "https://www.kedma.tn/2026/11/Concours%20ONH%202026.html"
+    },
+    {
+      "name": "Concouret",
+      "url": "https://www.concouret.tn/2026/11/concours-onh-tunisie.html"
+    },
+    {
+      "name": "Tunisie Concours",
+      "url": "https://tunisie-concours.tn/fr/concours/office-outni-zit-2026-345/"
+    }
+  ],
+  "checkedAgainstNotice": false,
+  "updated": "2026-12-24"
+}
