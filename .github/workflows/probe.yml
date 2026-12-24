@@ -13,20 +13,17 @@ jobs:
         run: |
           g() { curl -sSL -m 25 -A 'concours-showcase-bot' "$1"; }
           echo "@@BEGIN"
-          g https://www.tunisienumerique.com/robots.txt | grep -v '^#' | head -40
-          g https://tunisie-concours.tn/fr/concours/ > l.html
-          echo "@@CARD"; python3 -c "
-          s=open('l.html').read(); i=s.find('/fr/concours/cnfcpp'); print(s[i-1500:i+3000])"
-          echo "@@DETAIL"; g https://tunisie-concours.tn/fr/concours/stir-2027-376/ | grep -o '<script type="application/ld+json">[^<]*' | head -c 3000; echo
-          for u in https://www.kedma.tn https://www.concouret.tn; do echo "@@$u"; g "$u/feeds/posts/summary?alt=json&max-results=20" | jq -r '.feed.entry[]|.published["$t"][0:10]+" | "+.title["$t"]+" | "+(.link[]|select(.rel=="alternate").href)'; done
-          for u in https://www.tuniscope.com/rss https://www.babnet.net/feed.php https://www.tunisienumerique.com/feed/ https://www.tunisnow.tn/feed/ https://ar.tunisienumerique.com/feed/; do echo "@@$u"; g "$u" > f.xml; python3 - <<'P'
+          g https://tunisie-concours.tn/ar/concours/ > l.html
+          python3 - <<'P'
           import re
-          s=open('f.xml').read()
-          I=re.findall(r'<item[ >].*?</item>',s,re.S); print(len(I))
-          for x in I[:400]:
-              t=re.search(r'<title>(.*?)</title>',x,re.S); d=re.search(r'<pubDate>(.*?)</pubDate>',x); l=re.search(r'<link>(.*?)</link>',x,re.S)
-              t=t.group(1).strip()
-              if re.search('مناظر|انتداب|تنتدب|ينتدب|oncours|ecrut',t): print(d and d.group(1),'|',t,'|',l and l.group(1).strip()[:120])
-          if I: print('OLDEST',re.search(r'<pubDate>(.*?)</pubDate>',I[-1]).group(1)); print(I[0][:500])
+          s=open('l.html').read()
+          s=re.sub(r'<script.*?</script>|<svg.*?</svg>','',s,flags=re.S)
+          m=[x.start() for x in re.finditer(r'href="/ar/concours/[a-z]',s)]
+          print(len(m)); 
+          print('@@A',s[m[0]-900:m[0]+2200]); print('@@B',s[m[-1]-900:m[-1]+2000])
+          print('@@C',sorted(set(re.findall(r'data-[a-z-]+',s))))
           P
-          done
+          echo; echo @@SITEMAP; g https://tunisie-concours.tn/sitemap-concours.xml | head -c 900
+          echo; echo @@D; g https://tunisie-concours.tn/ar/concours/cnfcpp-2027-381/ | python3 -c "
+          import sys,re
+          s=sys.stdin.read(); print(re.findall(r'<script type=.application/ld.json.>(.*?)</script>',s,re.S)[-1][:2500]); print(re.search(r'<title>.*?</title>',s).group(0)); print(re.findall(r'concours.gov.tn[^\"<]*',s)[:3])"
