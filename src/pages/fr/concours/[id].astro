@@ -1,0 +1,11 @@
+---
+import Detail from '../../../components/Detail.astro';
+import { publishedConcours } from '../../../lib/concours';
+
+export async function getStaticPaths() {
+  return (await publishedConcours()).map((entry) => ({ params: { id: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+---
+
+<Detail entry={entry} lang="fr" />

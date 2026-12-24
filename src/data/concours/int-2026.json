@@ -1,0 +1,126 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "الهيئة الوطنية للاتصالات",
+    "fr": "Instance Nationale des Télécommunications (INT)"
+  },
+  "title": {
+    "ar": "انتداب 9 مهندسين ومتصرفين وعون سلامة",
+    "fr": "Recrutement de 9 ingénieurs, gestionnaires et agent de sécurité"
+  },
+  "posts": 9,
+  "positions": [
+    {
+      "name": {
+        "ar": "مهندس أول في الاتصالات",
+        "fr": "Ingénieur principal en télécommunications"
+      },
+      "count": 3
+    },
+    {
+      "name": {
+        "ar": "مهندس أول في الإعلامية أو الإحصاء",
+        "fr": "Ingénieur principal en informatique ou en statistique"
+      },
+      "count": 3
+    },
+    {
+      "name": {
+        "ar": "متصرف أول في القانون",
+        "fr": "Gestionnaire principal en droit"
+      },
+      "count": 1
+    },
+    {
+      "name": {
+        "ar": "متصرف في المحاسبة",
+        "fr": "Gestionnaire en comptabilité"
+      },
+      "count": 1
+    },
+    {
+      "name": {
+        "ar": "عون سلامة",
+        "fr": "Agent de sécurité"
+      },
+      "count": 1
+    }
+  ],
+  "levels": [
+    "school",
+    "licence",
+    "master",
+    "engineer"
+  ],
+  "closes": "2027-01-18",
+  "apply": {
+    "paper": "now",
+    "paperBy": [
+      "post",
+      "in-person"
+    ],
+    "address": {
+      "ar": "الهيئة الوطنية للاتصالات، نهج الشابية، مونبليزير، 1073 تونس",
+      "fr": "Instance Nationale des Télécommunications, rue Chabbia, Montplaisir, 1073 Tunis"
+    },
+    "steps": {
+      "ar": [
+        "جهّز الملف كاملا: كل ملف منقوص يُرفض آليا.",
+        "اكتب على الظرف اسمك والاختصاص ورمز الخطة، وعبارة «لا يفتح إلا من طرف لجنة المناظرة».",
+        "أرسله بالبريد مضمون الوصول مع الإعلام بالبلوغ، أو أودعه بمكتب الضبط."
+      ],
+      "fr": [
+        "Préparez un dossier complet : tout dossier incomplet est rejeté d’office.",
+        "Écrivez sur l’enveloppe votre nom, la spécialité, le code du poste et la mention « لا يفتح إلا من طرف لجنة المناظرة » (à n’ouvrir que par le jury).",
+        "Envoyez-le en recommandé avec accusé de réception, ou déposez-le au bureau d’ordre."
+      ]
+    }
+  },
+  "conditions": {
+    "ar": [
+      "الإطارات: 40 سنة على أقصى تقدير في آخر أجل للترشح.",
+      "عون السلامة: 35 سنة على أقصى تقدير."
+    ],
+    "fr": [
+      "Cadres : 40 ans au maximum à la date limite.",
+      "Agent de sécurité : 35 ans au maximum."
+    ]
+  },
+  "documents": {
+    "ar": [
+      "مطلب ترشح وسيرة ذاتية مفصلة",
+      "نسخة من بطاقة التعريف الوطنية",
+      "مضمون ولادة",
+      "4 صور شمسية",
+      "نسخ مطابقة للأصل من الشهائد وكشوف الأعداد",
+      "شهادة معادلة للشهائد الأجنبية أو الخاصة",
+      "البطاقة عدد 3 أو وصل طلبها، لم يمض عليها أكثر من 3 أشهر",
+      "شهادة طبية",
+      "عون السلامة: ما يفيد تسوية الوضعية العسكرية"
+    ],
+    "fr": [
+      "Demande de candidature et CV détaillé",
+      "Copie de la carte d’identité nationale",
+      "Extrait de naissance",
+      "4 photos d’identité",
+      "Copies certifiées des diplômes et relevés de notes",
+      "Équivalence pour les diplômes étrangers ou privés",
+      "Bulletin n° 3 ou reçu de demande, de moins de 3 mois",
+      "Certificat médical",
+      "Agent de sécurité : justificatif de situation militaire"
+    ]
+  },
+  "website": "https://www.intt.tn",
+  "sources": [
+    {
+      "name": "Tuniscope",
+      "url": "https://www.tuniscope.com/ar/article/447112/arabe/actu-arabe/recrutement144711"
+    },
+    {
+      "name": "Kedma.TN",
+      "url": "https://www.kedma.tn/2026/12/concours-intt-2026.html"
+    }
+  ],
+  "checkedAgainstNotice": false,
+  "updated": "2026-12-24"
+}

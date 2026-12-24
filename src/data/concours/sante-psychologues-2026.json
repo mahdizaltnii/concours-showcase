@@ -1,0 +1,61 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "وزارة الصحة",
+    "fr": "Ministère de la Santé"
+  },
+  "title": {
+    "ar": "انتداب 50 أخصائيا نفسانيا",
+    "fr": "Recrutement de 50 psychologues"
+  },
+  "posts": 50,
+  "positions": [
+    {
+      "name": {
+        "ar": "أخصائي نفساني",
+        "fr": "Psychologue"
+      },
+      "count": 50
+    }
+  ],
+  "levels": [],
+  "opens": "2026-11-30",
+  "closes": "2026-12-25",
+  "examDate": "2027-01-25",
+  "apply": {
+    "online": "https://www.santetunisie.rns.tn",
+    "paper": "if-invited",
+    "paperBy": [
+      "post"
+    ],
+    "address": {
+      "ar": "وزارة الصحة، نهج الدكتور حسونة بن عياد، 1029 باب سعدون، تونس",
+      "fr": "Ministère de la Santé, rue du Docteur Hassouna Ben Ayed, 1029 Bab Saadoun, Tunis"
+    },
+    "steps": {
+      "ar": [
+        "سجّل عن بعد على موقع وزارة الصحة.",
+        "لا ترسل أي ملف ورقي الآن: يُطلب الملف فقط من المترشحين المدعوين.",
+        "إذا طُلب منك الملف، أرسله بالبريد مضمون الوصول مع الإعلام بالبلوغ، واكتب على الظرف: «ملف ترشح للمناظرة الخارجية بالاختبارات لانتداب أخصائيين نفسانيين»."
+      ],
+      "fr": [
+        "Inscrivez-vous en ligne sur le site du ministère de la Santé.",
+        "N’envoyez aucun dossier papier maintenant : il est demandé seulement aux candidats convoqués.",
+        "Si le dossier vous est demandé, envoyez-le en recommandé avec accusé de réception et écrivez sur l’enveloppe : « Dossier de candidature au concours externe sur épreuves pour le recrutement de psychologues »."
+      ]
+    }
+  },
+  "website": "https://www.santetunisie.rns.tn",
+  "sources": [
+    {
+      "name": "Tunisie Numérique",
+      "url": "https://www.tunisienumerique.com/ministere-de-la-sante-ouverture-dun-concours-externe-pour-le-recrutement-de-50-psychologues/"
+    },
+    {
+      "name": "Tuniscope",
+      "url": "https://www.tuniscope.com/ar/article/444950/actu-arabe/arabe/sante-113411"
+    }
+  ],
+  "checkedAgainstNotice": false,
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,104 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "وزارة الشؤون الدينية",
+    "fr": "Ministère des Affaires religieuses"
+  },
+  "title": {
+    "ar": "انتداب 15 تقنيا ومتصرفا وسائقا",
+    "fr": "Recrutement de 15 techniciens, administrateurs et chauffeurs"
+  },
+  "posts": 15,
+  "positions": [
+    {
+      "name": {
+        "ar": "تقني (إعلامية، صيانة، كهرباء، هندسة مدنية)",
+        "fr": "Technicien (informatique, maintenance, électricité, génie civil)"
+      },
+      "count": 8
+    },
+    {
+      "name": {
+        "ar": "متصرف في القانون",
+        "fr": "Administrateur en droit"
+      },
+      "count": 3
+    },
+    {
+      "name": {
+        "ar": "متصرف في العلوم الاقتصادية",
+        "fr": "Administrateur en sciences économiques"
+      },
+      "count": 2
+    },
+    {
+      "name": {
+        "ar": "سائق (عامل صنف 4)",
+        "fr": "Chauffeur (ouvrier de catégorie 4)"
+      },
+      "count": 2
+    }
+  ],
+  "levels": [
+    "school",
+    "technician",
+    "licence"
+  ],
+  "opens": "2026-12-18",
+  "closes": "2027-01-18",
+  "examDate": "2027-02-18",
+  "apply": {
+    "online": "https://concours.affaires-religieuses.tn",
+    "paper": "if-invited",
+    "paperBy": [
+      "post",
+      "in-person"
+    ],
+    "steps": {
+      "ar": [
+        "اختر المناظرة والاختصاص على موقع التسجيل.",
+        "عمّر الاستمارة وراجعها قبل التأكيد.",
+        "نزّل الاستمارة واحتفظ بها لإرفاقها بالملف.",
+        "لا ترسل أي ملف ورقي الآن: يُطلب الملف فقط من المترشحين المدعوين."
+      ],
+      "fr": [
+        "Choisissez le concours et la spécialité sur le site d’inscription.",
+        "Remplissez le formulaire et vérifiez-le avant de confirmer.",
+        "Téléchargez le formulaire et gardez-le pour le joindre au dossier.",
+        "N’envoyez aucun dossier papier maintenant : il est demandé seulement aux candidats convoqués."
+      ]
+    }
+  },
+  "conditions": {
+    "ar": [
+      "السن: 40 سنة على أقصى تقدير، مع مراعاة الاستثناءات القانونية.",
+      "السائق: رخصة سياقة صنف «ب» منذ سنتين على الأقل."
+    ],
+    "fr": [
+      "Âge : 40 ans au maximum, sauf exceptions légales.",
+      "Chauffeur : permis B depuis au moins deux ans."
+    ]
+  },
+  "warning": {
+    "ar": "أكدت الصحافة مناظرة التقنيين الثمانية. مناظرتا المتصرفين والسائقين مذكورتان في مصدر واحد، وتختلف المصادر في أحد اختصاصات التقنيين.",
+    "fr": "La presse confirme le concours des 8 techniciens. Ceux des administrateurs et des chauffeurs figurent dans une seule source, et une spécialité de technicien varie selon les sources."
+  },
+  "communique": "https://concours.affaires-religieuses.tn/annonce_concours.pdf",
+  "website": "https://concours.affaires-religieuses.tn",
+  "sources": [
+    {
+      "name": "Kedma.TN",
+      "url": "https://www.kedma.tn/2026/12/Concours%20Affaires%20Religieuses.html"
+    },
+    {
+      "name": "Babnet",
+      "url": "https://www.babnet.net/cadredetail-341319.asp"
+    },
+    {
+      "name": "Tuniscope",
+      "url": "https://www.tuniscope.com/article/446470/actualites/tunisie/concours-de-recrutement-153014"
+    }
+  ],
+  "checkedAgainstNotice": false,
+  "updated": "2026-12-24"
+}

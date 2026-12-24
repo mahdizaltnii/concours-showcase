@@ -1,0 +1,122 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "المركز الوطني للتكوين المستمر والترقية المهنية",
+    "fr": "Centre national de formation continue et de promotion professionnelle (CNFCPP)"
+  },
+  "title": {
+    "ar": "انتداب 24 عونا وإطارا",
+    "fr": "Recrutement de 24 agents et cadres"
+  },
+  "posts": 24,
+  "positions": [
+    {
+      "name": {
+        "ar": "مهندس أول (إعلامية، هندسة صناعية)",
+        "fr": "Ingénieur principal (informatique, génie industriel)"
+      }
+    },
+    {
+      "name": {
+        "ar": "محلل في ذكاء الأعمال",
+        "fr": "Analyste en informatique décisionnelle"
+      }
+    },
+    {
+      "name": {
+        "ar": "متصرف",
+        "fr": "Administrateur"
+      }
+    },
+    {
+      "name": {
+        "ar": "ملحق إدارة",
+        "fr": "Attaché d’administration"
+      }
+    },
+    {
+      "name": {
+        "ar": "مساعد مديرية",
+        "fr": "Assistant de direction"
+      }
+    },
+    {
+      "name": {
+        "ar": "كاتب إداري",
+        "fr": "Commis d’administration"
+      }
+    },
+    {
+      "name": {
+        "ar": "سائق",
+        "fr": "Chauffeur"
+      }
+    },
+    {
+      "name": {
+        "ar": "عون تنظيف",
+        "fr": "Agent de nettoyage"
+      }
+    }
+  ],
+  "levels": [
+    "school",
+    "technician",
+    "licence",
+    "engineer"
+  ],
+  "opens": "2026-12-18",
+  "closes": "2027-01-08",
+  "apply": {
+    "online": "https://concours.cnfcpp.tn",
+    "paper": "if-invited",
+    "paperBy": [
+      "post",
+      "in-person"
+    ],
+    "address": {
+      "ar": "92 نهج فلسطين، البلفدير، 1002 تونس",
+      "fr": "92 rue de Palestine, Belvédère, 1002 Tunis"
+    },
+    "steps": {
+      "ar": [
+        "اختر خطة واحدة ورمزها. الترشح لأكثر من خطة يؤدي إلى الرفض.",
+        "راجع معطياتك ثم صادق عليها: لا يمكن تغييرها بعد ذلك.",
+        "اطبع الاستمارة وأمضها واحتفظ بها.",
+        "إذا وصلتك دعوة، قدّم الملف الورقي في أجل 21 يوما."
+      ],
+      "fr": [
+        "Choisissez un seul poste et son code. Postuler à plusieurs postes entraîne le rejet.",
+        "Vérifiez vos données puis validez : elles ne sont plus modifiables ensuite.",
+        "Imprimez, signez et conservez le formulaire.",
+        "Si vous êtes convoqué, remettez le dossier papier sous 21 jours."
+      ]
+    }
+  },
+  "conditions": {
+    "ar": [
+      "الرموز من 01 إلى 16: 40 سنة على أقصى تقدير في 1 جانفي 2026.",
+      "الرموز من 17 إلى 21: 35 سنة على أقصى تقدير في 1 جانفي 2026.",
+      "السائق: رخصة سياقة صنف «ب» منذ سنتين على الأقل."
+    ],
+    "fr": [
+      "Codes 01 à 16 : 40 ans au maximum au 1er janvier 2026.",
+      "Codes 17 à 21 : 35 ans au maximum au 1er janvier 2026.",
+      "Chauffeur : permis B depuis au moins deux ans."
+    ]
+  },
+  "communique": "https://www.cnfcpp.tn/wp-content/uploads/2026/12/%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA-%D9%85%D8%B9-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-08-%D8%AC%D8%A7%D9%86%D9%81%D9%8A-2027-%D8%A7%D8%AE%D8%B1-%D8%A7%D8%AC%D9%84.pdf",
+  "website": "https://www.cnfcpp.tn",
+  "sources": [
+    {
+      "name": "Kedma.TN",
+      "url": "https://www.kedma.tn/2026/12/Concours%20CNFCPP%202026.html"
+    },
+    {
+      "name": "Tunisie Concours",
+      "url": "https://tunisie-concours.tn/fr/concours/cnfcpp-2027-381/"
+    }
+  ],
+  "checkedAgainstNotice": false,
+  "updated": "2026-12-24"
+}

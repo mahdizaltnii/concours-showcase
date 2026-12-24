@@ -1,0 +1,91 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "المتحف الوطني للفن الحديث والمعاصر",
+    "fr": "Musée national d’art moderne et contemporain"
+  },
+  "title": {
+    "ar": "انتداب 7 أعوان وإطارات",
+    "fr": "Recrutement de 7 agents et cadres"
+  },
+  "posts": 7,
+  "positions": [
+    {
+      "name": {
+        "ar": "متصرف (مالية، قانون عام)",
+        "fr": "Administrateur (finance, droit public)"
+      },
+      "count": 2
+    },
+    {
+      "name": {
+        "ar": "عامل صنف أول",
+        "fr": "Ouvrier de première catégorie"
+      },
+      "count": 2
+    },
+    {
+      "name": {
+        "ar": "تقني أول في تصميم الصورة",
+        "fr": "Technicien principal en design graphique"
+      },
+      "count": 1
+    },
+    {
+      "name": {
+        "ar": "تقني في الإدارة والاتصال",
+        "fr": "Technicien en administration et communication"
+      },
+      "count": 1
+    },
+    {
+      "name": {
+        "ar": "سائق صنف 6",
+        "fr": "Chauffeur de catégorie 6"
+      },
+      "count": 1
+    }
+  ],
+  "levels": [],
+  "opens": "2026-12-21",
+  "closes": "2027-01-25",
+  "apply": {
+    "online": "https://www.concours.gov.tn",
+    "paper": "now",
+    "paperBy": [
+      "post",
+      "in-person"
+    ],
+    "address": {
+      "ar": "مكتب الضبط المركزي للمتحف، مدينة الثقافة، تونس",
+      "fr": "Bureau d’ordre central du musée, Cité de la Culture, Tunis"
+    },
+    "steps": {
+      "ar": [
+        "سجّل وجوبا على البوابة الوطنية للمناظرات.",
+        "اطبع الاستمارة وأرفقها بالوثائق المطلوبة.",
+        "اكتب على الظرف الخطة المترشح لها.",
+        "أودع الملف بمكتب الضبط، أو أرسله بالبريد السريع أو مضمون الوصول."
+      ],
+      "fr": [
+        "Inscrivez-vous obligatoirement sur le portail national des concours.",
+        "Imprimez le formulaire et joignez les pièces demandées.",
+        "Écrivez sur l’enveloppe le poste visé.",
+        "Déposez le dossier au bureau d’ordre, ou envoyez-le par courrier rapide ou recommandé."
+      ]
+    }
+  },
+  "website": "https://www.concours.gov.tn",
+  "sources": [
+    {
+      "name": "La Presse",
+      "url": "https://www.lapresse.tn/2026/12/22/le-musee-national-dart-moderne-et-contemporain-ouvre-un-concours-externe-pour-recruter-sept-agents-et-cadres/"
+    },
+    {
+      "name": "Assabah News",
+      "url": "https://www.assabahnews.tn/ar/%D9%85%D9%86%D9%88%D9%91%D8%B9%D8%A7%D8%AA/%D8%B9%D8%B1%D9%88%D8%B6-%D8%B4%D8%BA%D9%84/1129963-%D9%85%D8%AA%D8%AD%D9%81-%D8%A7%D9%84%D9%81%D9%86-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B5%D8%B1-%D9%8A%D9%86%D8%AA%D8%AF%D8%A8-7-%D8%A3%D8%B9%D9%88%D8%A7%D9%86/"
+    }
+  ],
+  "checkedAgainstNotice": false,
+  "updated": "2026-12-24"
+}

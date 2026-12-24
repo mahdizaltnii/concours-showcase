@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/alexandria/wght.css';
+@import '@fontsource/ibm-plex-sans-arabic/400.css';
+@import '@fontsource/ibm-plex-sans-arabic/600.css';
+
+@theme {
+  --font-display: 'Alexandria Variable', 'Segoe UI', Tahoma, sans-serif;
+  --font-sans: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-door: var(--door);
+  --color-link: var(--link);
+  --color-urgent: var(--urgent);
+  --color-note: var(--note);
+}
+
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#ffffff, #0d1522);
+  --ink: light-dark(#13203a, #e9eef7);
+  --soft: light-dark(#526079, #a3b1c8);
+  --line: light-dark(#d3dbe8, #2a3850);
+  --door: light-dark(#0f56b3, #0c3f86);
+  --link: light-dark(#0f56b3, #8dbbff);
+  --urgent: light-dark(#c3221f, #ff8b80);
+  --note: light-dark(#fff3cf, #3a2f10);
+}
+
+@layer base {
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display text-balance;
+  }
+  [hidden] {
+    display: none !important;
+  }
+  :focus-visible {
+    outline: 3px solid var(--link);
+    outline-offset: 3px;
+  }
+}
+
+@utility wrap {
+  width: 100%;
+  max-width: 1080px;
+  margin-inline: auto;
+  padding-inline: clamp(16px, 4vw, 40px);
+}

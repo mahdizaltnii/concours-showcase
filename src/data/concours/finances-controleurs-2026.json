@@ -1,0 +1,77 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "وزارة المالية",
+    "fr": "Ministère des Finances"
+  },
+  "title": {
+    "ar": "انتداب 529 مراقبا للمصالح المالية",
+    "fr": "Recrutement de 529 contrôleurs des services financiers"
+  },
+  "posts": 529,
+  "positions": [
+    {
+      "name": {
+        "ar": "مراقب للمصالح المالية",
+        "fr": "Contrôleur des services financiers"
+      },
+      "count": 529
+    }
+  ],
+  "levels": [
+    "bac"
+  ],
+  "opens": "2026-12-25",
+  "closes": "2027-01-08",
+  "examDate": "2027-02-01",
+  "apply": {
+    "online": "https://www.finances.gov.tn",
+    "paper": "if-invited",
+    "paperBy": [
+      "post"
+    ],
+    "address": {
+      "ar": "وزارة المالية، ساحة الحكومة، القصبة، 1020 تونس",
+      "fr": "Ministère des Finances, place du Gouvernement, La Kasbah, 1020 Tunis"
+    },
+    "steps": {
+      "ar": [
+        "سجّل عن بعد على موقع وزارة المالية بداية من 25 ديسمبر 2026.",
+        "تثبت في البلاغ من موعد إرسال الملف الورقي قبل إرساله.",
+        "يُرسل الملف بالبريد مضمون الوصول مع الإعلام بالبلوغ، ويُكتب عنوان المناظرة على الظرف."
+      ],
+      "fr": [
+        "Inscrivez-vous en ligne sur le site du ministère des Finances à partir du 25 décembre 2026.",
+        "Vérifiez dans l’avis à quel moment envoyer le dossier papier avant de l’expédier.",
+        "Le dossier part en recommandé avec accusé de réception, avec l’intitulé du concours sur l’enveloppe."
+      ]
+    }
+  },
+  "conditions": {
+    "ar": [
+      "البكالوريا أو شهادة معادلة.",
+      "أو شهادة تكوين منظرة بالمستوى 3 في الإدارة أو الاقتصاد والتصرف أو المحاسبة أو المالية أو التجارة أو الإعلامية."
+    ],
+    "fr": [
+      "Baccalauréat ou diplôme équivalent.",
+      "Ou certificat de formation homologué au niveau 3 en administration, économie et gestion, comptabilité, finance, commerce ou informatique."
+    ]
+  },
+  "warning": {
+    "ar": "تختلف المصادر: يقول أحدها إن الملف الورقي يُرسل بعد التسجيل، ويقول آخر إنه يُرسل فقط عند الطلب. راجع البلاغ الرسمي.",
+    "fr": "Les sources divergent : l’une dit d’envoyer le dossier papier après l’inscription, l’autre seulement s’il est demandé. Vérifiez l’avis officiel."
+  },
+  "website": "https://www.finances.gov.tn",
+  "sources": [
+    {
+      "name": "Tuniscope",
+      "url": "https://www.tuniscope.com/article/445911/actualites/tunisie/ministere-des-finances-145208548"
+    },
+    {
+      "name": "Kedma.TN",
+      "url": "https://www.kedma.tn/2026/11/concours-finances-2026-controleurs.html"
+    }
+  ],
+  "checkedAgainstNotice": false,
+  "updated": "2026-12-24"
+}

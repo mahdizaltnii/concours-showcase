@@ -1,0 +1,69 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "السجل الوطني للمؤسسات",
+    "fr": "Registre National des Entreprises"
+  },
+  "title": {
+    "ar": "انتداب 4 مهندسين ومحللين",
+    "fr": "Recrutement de 4 ingénieurs et analystes"
+  },
+  "posts": 4,
+  "positions": [
+    {
+      "name": {
+        "ar": "مهندس أول في البرمجة الإعلامية",
+        "fr": "Ingénieur principal en programmation informatique"
+      },
+      "count": 1
+    },
+    {
+      "name": {
+        "ar": "مهندس أول في الشبكات والسلامة المعلوماتية",
+        "fr": "Ingénieur principal en réseaux et sécurité informatique"
+      },
+      "count": 1
+    },
+    {
+      "name": {
+        "ar": "محلل أول في تحليل البيانات",
+        "fr": "Analyste principal en analyse de données"
+      },
+      "count": 2
+    }
+  ],
+  "levels": [
+    "master",
+    "engineer"
+  ],
+  "opens": "2026-11-27",
+  "closes": "2026-12-30",
+  "apply": {
+    "online": "https://www.concours.gov.tn",
+    "paper": "none",
+    "steps": {
+      "ar": [
+        "اقرأ شروط المشاركة على موقع السجل الوطني للمؤسسات.",
+        "قدّم ترشحك عبر البوابة الوطنية للمناظرات."
+      ],
+      "fr": [
+        "Lisez les conditions de participation sur le site du RNE.",
+        "Déposez votre candidature sur le portail national des concours."
+      ]
+    }
+  },
+  "warning": {
+    "ar": "لم نجد قائمة الوثائق ولا شرط السن. راجع البلاغ الرسمي قبل الترشح.",
+    "fr": "Nous n’avons trouvé ni la liste des pièces ni la limite d’âge. Consultez l’avis officiel avant de postuler."
+  },
+  "communique": "https://www.concours.gov.tn/P1/index31.aspx?id=388",
+  "website": "https://www.home.registre-entreprises.tn",
+  "sources": [
+    {
+      "name": "Tunisie Concours",
+      "url": "https://tunisie-concours.tn/fr/concours/rne-2026-342/"
+    }
+  ],
+  "checkedAgainstNotice": false,
+  "updated": "2026-12-24"
+}

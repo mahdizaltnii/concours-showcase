@@ -1,0 +1,57 @@
+{
+  "status": "published",
+  "organisation": {
+    "ar": "وزارة الشباب والرياضة",
+    "fr": "Ministère de la Jeunesse et des Sports"
+  },
+  "title": {
+    "ar": "انتداب 38 متصرفا",
+    "fr": "Recrutement de 38 administrateurs"
+  },
+  "posts": 38,
+  "positions": [
+    {
+      "name": {
+        "ar": "متصرف في العلوم الاقتصادية",
+        "fr": "Administrateur en sciences économiques"
+      },
+      "count": 20
+    },
+    {
+      "name": {
+        "ar": "متصرف في القانون",
+        "fr": "Administrateur en droit"
+      },
+      "count": 18
+    }
+  ],
+  "levels": [],
+  "opens": "2027-01-05",
+  "closes": "2027-01-22",
+  "examDate": "2027-02-22",
+  "apply": {
+    "online": "https://mjs.tn",
+    "paper": "none",
+    "steps": {
+      "ar": [
+        "سجّل عن بعد على موقع وزارة الشباب والرياضة بداية من 5 جانفي 2027."
+      ],
+      "fr": [
+        "Inscrivez-vous en ligne sur le site du ministère de la Jeunesse et des Sports à partir du 5 janvier 2027."
+      ]
+    }
+  },
+  "warning": {
+    "ar": "لم تذكر المصادر رابط استمارة التسجيل. ابحث عنه على موقع الوزارة عند فتح باب الترشح.",
+    "fr": "Les sources ne donnent pas le lien du formulaire. Cherchez-le sur le site du ministère à l’ouverture."
+  },
+  "website": "https://mjs.tn",
+  "sources": [
+    {
+      "name": "Tunisie Numérique",
+      "url": "https://www.tunisienumerique.com/tunisie-le-ministere-de-la-jeunesse-et-des-sports-ouvre-un-concours-pour-recruter-38-administrateurs/"
+    }
+  ],
+  "checkedAgainstNotice": false,
+  "updated": "2026-12-24"
+}
