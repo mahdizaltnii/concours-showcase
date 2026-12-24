@@ -9,33 +9,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
-      - run: |
-          probe() {
-            f=$(mktemp)
-            r=$(curl -sSL -m 25 -A 'concours-showcase-bot' -o "$f" -w '%{http_code} %{content_type} %{size_download} %{url_effective}' "$1" 2>&1 | tail -1)
-            { echo "=== $1"; echo "$r"; case "$1" in *robots.txt) head -c 900 "$f";; *) tr '\n' ' ' < "$f" | head -c 700;; esac; echo; } > "$f.out"; cat "$f.out"
-          }
-          export -f probe
-          printf '%s\n' \
-            https://www.concours.gov.tn/robots.txt \
-            'https://www.concours.gov.tn/P1/index15.aspx?id=pub' \
-            http://www.concours.gov.tn/ \
-            'https://www.concours.gov.tn/P1/index31.aspx?id=407' \
-            https://tunisie-concours.tn/robots.txt \
-            https://tunisie-concours.tn/fr/concours/ \
-            https://tunisie-concours.tn/sitemap.xml \
-            https://www.kedma.tn/robots.txt \
-            'https://www.kedma.tn/feeds/posts/default?alt=json&max-results=5' \
-            https://www.tuniscope.com/robots.txt \
-            https://www.tuniscope.com/rss \
-            https://www.babnet.net/robots.txt \
-            https://www.babnet.net/feed.php \
-            https://www.tunisienumerique.com/robots.txt \
-            https://www.tunisienumerique.com/feed/ \
-            https://www.concouret.tn/robots.txt \
-            'https://www.concouret.tn/feeds/posts/default?alt=json&max-results=5' \
-            https://www.emploi.nat.tn/robots.txt \
-            https://www.finances.gov.tn/robots.txt \
-            https://www.tunisnow.tn/robots.txt \
-            https://www.tunisnow.tn/feed/ \
-            | xargs -P 6 -I{} bash -c 'probe "$1"' _ {}
+      - shell: bash {0}
+        run: |
+          g() { curl -sSL -m 25 -A 'concours-showcase-bot' "$1"; }
+          echo "@@BEGIN"
+          g https://www.tunisienumerique.com/robots.txt | grep -v '^#' | head -40
+          g https://tunisie-concours.tn/fr/concours/ > l.html
+          echo "@@CARD"; python3 -c "
+          s=open('l.html').read(); i=s.find('/fr/concours/cnfcpp'); print(s[i-1500:i+3000])"
+          echo "@@DETAIL"; g https://tunisie-concours.tn/fr/concours/stir-2027-376/ | grep -o '<script type="application/ld+json">[^<]*' | head -c 3000; echo
+          for u in https://www.kedma.tn https://www.concouret.tn; do echo "@@$u"; g "$u/feeds/posts/summary?alt=json&max-results=20" | jq -r '.feed.entry[]|.published["$t"][0:10]+" | "+.title["$t"]+" | "+(.link[]|select(.rel=="alternate").href)'; done
+          for u in https://www.tuniscope.com/rss https://www.babnet.net/feed.php https://www.tunisienumerique.com/feed/ https://www.tunisnow.tn/feed/ https://ar.tunisienumerique.com/feed/; do echo "@@$u"; g "$u" > f.xml; python3 - <<'P'
+          import re
+          s=open('f.xml').read()
+          I=re.findall(r'<item[ >].*?</item>',s,re.S); print(len(I))
+          for x in I[:400]:
+              t=re.search(r'<title>(.*?)</title>',x,re.S); d=re.search(r'<pubDate>(.*?)</pubDate>',x); l=re.search(r'<link>(.*?)</link>',x,re.S)
+              t=t.group(1).strip()
+              if re.search('مناظر|انتداب|تنتدب|ينتدب|oncours|ecrut',t): print(d and d.group(1),'|',t,'|',l and l.group(1).strip()[:120])
+          if I: print('OLDEST',re.search(r'<pubDate>(.*?)</pubDate>',I[-1]).group(1)); print(I[0][:500])
+          P
+          done
